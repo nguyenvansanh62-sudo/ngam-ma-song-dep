@@ -1,7 +1,14 @@
 {
-  "cap_nhat_luc": "2026-11-28T19:01:55+07:00",
+  "cap_nhat_luc": "2026-11-29T03:22:56+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Được giao nhiều hàng hơn, tại sao khách vẫn từ chối?",
+      "link": "https://www.youtube.com/watch?v=mfb0XZ-GDI4",
+      "video_id": "mfb0XZ-GDI4",
+      "ngay": "28/11/2026",
+      "gio": "20:08"
+    },
     {
       "tieu_de": "Thông Xanh Chiều Vàng | Rừng Thông Xanh Nắng Chiều",
       "link": "https://www.youtube.com/watch?v=9o5A5GRbRHw",
@@ -36,13 +43,6 @@
       "video_id": "PzovGUC86ys",
       "ngay": "27/11/2026",
       "gio": "20:22"
-    },
-    {
-      "tieu_de": "Lau Trắng Chiều Nay | Cỏ Lau Trắng Ven Sông",
-      "link": "https://www.youtube.com/watch?v=-BuHmP8sW8Y",
-      "video_id": "-BuHmP8sW8Y",
-      "ngay": "27/11/2026",
-      "gio": "15:30"
     }
   ]
 }
