@@ -1,7 +1,21 @@
 {
-  "cap_nhat_luc": "2026-11-29T03:22:56+07:00",
+  "cap_nhat_luc": "2026-11-29T08:28:39+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Ngày mới vui tươi | Làng quê hoạt hình",
+      "link": "https://www.youtube.com/watch?v=OrUjmKhtxYo",
+      "video_id": "OrUjmKhtxYo",
+      "ngay": "29/11/2026",
+      "gio": "05:16"
+    },
+    {
+      "tieu_de": "Có nhiều nguồn thu nhập chưa chắc đã là đa dạng hóa",
+      "link": "https://www.youtube.com/watch?v=vcxkMz9zqx4",
+      "video_id": "vcxkMz9zqx4",
+      "ngay": "29/11/2026",
+      "gio": "04:38"
+    },
     {
       "tieu_de": "Được giao nhiều hàng hơn, tại sao khách vẫn từ chối?",
       "link": "https://www.youtube.com/watch?v=mfb0XZ-GDI4",
@@ -29,20 +43,6 @@
       "video_id": "VekQn6ge1g0",
       "ngay": "28/11/2026",
       "gio": "05:18"
-    },
-    {
-      "tieu_de": "Muốn thay đổi lâu dài, đừng chỉ học một mình",
-      "link": "https://www.youtube.com/watch?v=sLvE7fKgK0Y",
-      "video_id": "sLvE7fKgK0Y",
-      "ngay": "28/11/2026",
-      "gio": "05:14"
-    },
-    {
-      "tieu_de": "Ba bước giúp bạn nhìn lại và tháo gỡ chướng ngại tinh thần",
-      "link": "https://www.youtube.com/watch?v=PzovGUC86ys",
-      "video_id": "PzovGUC86ys",
-      "ngay": "27/11/2026",
-      "gio": "20:22"
     }
   ]
 }
