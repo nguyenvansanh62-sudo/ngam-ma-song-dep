@@ -1,7 +1,14 @@
 {
-  "cap_nhat_luc": "2026-11-29T17:41:40+07:00",
+  "cap_nhat_luc": "2026-11-30T02:27:34+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Đừng chỉ đếm số lần thất bại, hãy nhìn kết quả cuối cùng",
+      "link": "https://www.youtube.com/watch?v=riS0phFozl0",
+      "video_id": "riS0phFozl0",
+      "ngay": "29/11/2026",
+      "gio": "19:54"
+    },
     {
       "tieu_de": "Chiều an cầu tre | Cầu tre bắc qua sông",
       "link": "https://www.youtube.com/watch?v=Bdz66QjObcg",
@@ -36,13 +43,6 @@
       "video_id": "mfb0XZ-GDI4",
       "ngay": "28/11/2026",
       "gio": "20:08"
-    },
-    {
-      "tieu_de": "Thông Xanh Chiều Vàng | Rừng Thông Xanh Nắng Chiều",
-      "link": "https://www.youtube.com/watch?v=9o5A5GRbRHw",
-      "video_id": "9o5A5GRbRHw",
-      "ngay": "28/11/2026",
-      "gio": "15:30"
     }
   ]
 }
