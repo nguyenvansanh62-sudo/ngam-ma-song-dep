@@ -1,7 +1,21 @@
 {
-  "cap_nhat_luc": "2026-11-30T02:27:34+07:00",
+  "cap_nhat_luc": "2026-11-30T09:03:42+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Ngày Mới Thảnh Thơi | Hồ Cá Chép Vàng",
+      "link": "https://www.youtube.com/watch?v=eVzXKLIES3A",
+      "video_id": "eVzXKLIES3A",
+      "ngay": "30/11/2026",
+      "gio": "05:25"
+    },
+    {
+      "tieu_de": "Đối thủ cạnh tranh không phải lúc nào cũng là người lấy mất khách hàng của bạn",
+      "link": "https://www.youtube.com/watch?v=fjbM1eWbiw8",
+      "video_id": "fjbM1eWbiw8",
+      "ngay": "30/11/2026",
+      "gio": "04:46"
+    },
     {
       "tieu_de": "Đừng chỉ đếm số lần thất bại, hãy nhìn kết quả cuối cùng",
       "link": "https://www.youtube.com/watch?v=riS0phFozl0",
@@ -29,20 +43,6 @@
       "video_id": "OrUjmKhtxYo",
       "ngay": "29/11/2026",
       "gio": "05:16"
-    },
-    {
-      "tieu_de": "Có nhiều nguồn thu nhập chưa chắc đã là đa dạng hóa",
-      "link": "https://www.youtube.com/watch?v=vcxkMz9zqx4",
-      "video_id": "vcxkMz9zqx4",
-      "ngay": "29/11/2026",
-      "gio": "04:38"
-    },
-    {
-      "tieu_de": "Được giao nhiều hàng hơn, tại sao khách vẫn từ chối?",
-      "link": "https://www.youtube.com/watch?v=mfb0XZ-GDI4",
-      "video_id": "mfb0XZ-GDI4",
-      "ngay": "28/11/2026",
-      "gio": "20:08"
     }
   ]
 }
