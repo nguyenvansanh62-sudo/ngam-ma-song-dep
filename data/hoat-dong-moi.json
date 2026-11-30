@@ -1,7 +1,21 @@
 {
-  "cap_nhat_luc": "2026-11-30T09:03:42+07:00",
+  "cap_nhat_luc": "2026-11-30T18:56:14+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Buồm Trắng Chiều An | Thuyền Buồm Trắng",
+      "link": "https://www.youtube.com/watch?v=O0RG4FBjDws",
+      "video_id": "O0RG4FBjDws",
+      "ngay": "30/11/2026",
+      "gio": "15:30"
+    },
+    {
+      "tieu_de": "Bên tháp minaret thánh đường Putra — cao vút giữa trời xanh",
+      "link": "https://www.youtube.com/watch?v=JXkPQPXpaE8",
+      "video_id": "JXkPQPXpaE8",
+      "ngay": "30/11/2026",
+      "gio": "10:09"
+    },
     {
       "tieu_de": "Ngày Mới Thảnh Thơi | Hồ Cá Chép Vàng",
       "link": "https://www.youtube.com/watch?v=eVzXKLIES3A",
@@ -29,20 +43,6 @@
       "video_id": "Bdz66QjObcg",
       "ngay": "29/11/2026",
       "gio": "15:30"
-    },
-    {
-      "tieu_de": "Quảng trường rộng thênh thang — một mình mà chẳng cô đơn",
-      "link": "https://www.youtube.com/watch?v=2DrPj2MqKao",
-      "video_id": "2DrPj2MqKao",
-      "ngay": "29/11/2026",
-      "gio": "10:04"
-    },
-    {
-      "tieu_de": "Ngày mới vui tươi | Làng quê hoạt hình",
-      "link": "https://www.youtube.com/watch?v=OrUjmKhtxYo",
-      "video_id": "OrUjmKhtxYo",
-      "ngay": "29/11/2026",
-      "gio": "05:16"
     }
   ]
 }
