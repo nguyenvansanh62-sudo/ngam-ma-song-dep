@@ -1,7 +1,35 @@
 {
-  "cap_nhat_luc": "2026-12-02T04:39:13+07:00",
+  "cap_nhat_luc": "2026-12-03T00:38:31+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Đòn bẩy tài chính giống như con dao: Hữu ích hay nguy hiểm tùy người sử dụng",
+      "link": "https://www.youtube.com/watch?v=aHvTnwnRSbs",
+      "video_id": "aHvTnwnRSbs",
+      "ngay": "02/12/2026",
+      "gio": "21:03"
+    },
+    {
+      "tieu_de": "Chiều Vui Nhẹ Nhàng | Đồi Hoa Hoạt Hình Với Chú Thỏ Trắng",
+      "link": "https://www.youtube.com/watch?v=BUbbIBpokUA",
+      "video_id": "BUbbIBpokUA",
+      "ngay": "02/12/2026",
+      "gio": "15:30"
+    },
+    {
+      "tieu_de": "Ngày Mới Quê Hương | Bình Minh Bên Cây Đa Giếng Nước Đầu Làng",
+      "link": "https://www.youtube.com/watch?v=vjxFSdmJVS4",
+      "video_id": "vjxFSdmJVS4",
+      "ngay": "02/12/2026",
+      "gio": "05:18"
+    },
+    {
+      "tieu_de": "Muốn cạnh tranh tốt hơn, hãy bắt đầu từ sở trường của mình",
+      "link": "https://www.youtube.com/watch?v=6dS4Wi7CAnU",
+      "video_id": "6dS4Wi7CAnU",
+      "ngay": "02/12/2026",
+      "gio": "04:40"
+    },
     {
       "tieu_de": "Sản phẩm từng bán chạy, tại sao vẫn phải thay đổi?",
       "link": "https://www.youtube.com/watch?v=mqLR2KWjSr8",
@@ -15,34 +43,6 @@
       "video_id": "dFQVR8kwYnA",
       "ngay": "01/12/2026",
       "gio": "15:30"
-    },
-    {
-      "tieu_de": "Áo đỏ trước mái vòm hồng — một khung hình đáng nhớ ở Putra",
-      "link": "https://www.youtube.com/watch?v=jhQgOO0upKE",
-      "video_id": "jhQgOO0upKE",
-      "ngay": "01/12/2026",
-      "gio": "10:07"
-    },
-    {
-      "tieu_de": "Ngày Mới Vàng Rực | Vườn Cúc Vàng Bên Sông",
-      "link": "https://www.youtube.com/watch?v=GxBinz7aH6w",
-      "video_id": "GxBinz7aH6w",
-      "ngay": "01/12/2026",
-      "gio": "05:11"
-    },
-    {
-      "tieu_de": "Giữ vững mục tiêu, nhưng đừng cứng nhắc trong cách làm",
-      "link": "https://www.youtube.com/watch?v=H4621aoUEV0",
-      "video_id": "H4621aoUEV0",
-      "ngay": "01/12/2026",
-      "gio": "04:37"
-    },
-    {
-      "tieu_de": "Muốn quán đông khách, hãy hỏi vì sao khách không quay lại",
-      "link": "https://www.youtube.com/watch?v=0_Voq4Pawkc",
-      "video_id": "0_Voq4Pawkc",
-      "ngay": "30/11/2026",
-      "gio": "20:29"
     }
   ]
 }
