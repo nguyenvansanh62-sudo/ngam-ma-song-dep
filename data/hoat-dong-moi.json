@@ -1,7 +1,35 @@
 {
-  "cap_nhat_luc": "2026-12-03T00:38:31+07:00",
+  "cap_nhat_luc": "2026-12-04T02:44:59+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Biết nói không với cuộc vui để nói có với mục tiêu",
+      "link": "https://www.youtube.com/watch?v=p9IyQDcD_A0",
+      "video_id": "p9IyQDcD_A0",
+      "ngay": "03/12/2026",
+      "gio": "18:26"
+    },
+    {
+      "tieu_de": "Chiều Quê Bình Yên | Đàn Trâu Bên Bờ Sông",
+      "link": "https://www.youtube.com/watch?v=kUlomu8onsI",
+      "video_id": "kUlomu8onsI",
+      "ngay": "03/12/2026",
+      "gio": "15:30"
+    },
+    {
+      "tieu_de": "Ngày Mới Thắm Tươi | Vườn Hoa Thược Dược Bên Bờ Sông",
+      "link": "https://www.youtube.com/watch?v=6c4-W8V2pVU",
+      "video_id": "6c4-W8V2pVU",
+      "ngay": "03/12/2026",
+      "gio": "05:14"
+    },
+    {
+      "tieu_de": "Muốn tiến bộ, đôi khi phải bước ra khỏi sự thoải mái",
+      "link": "https://www.youtube.com/watch?v=JPt-_PBrp0Y",
+      "video_id": "JPt-_PBrp0Y",
+      "ngay": "03/12/2026",
+      "gio": "04:43"
+    },
     {
       "tieu_de": "Đòn bẩy tài chính giống như con dao: Hữu ích hay nguy hiểm tùy người sử dụng",
       "link": "https://www.youtube.com/watch?v=aHvTnwnRSbs",
@@ -14,34 +42,6 @@
       "link": "https://www.youtube.com/watch?v=BUbbIBpokUA",
       "video_id": "BUbbIBpokUA",
       "ngay": "02/12/2026",
-      "gio": "15:30"
-    },
-    {
-      "tieu_de": "Ngày Mới Quê Hương | Bình Minh Bên Cây Đa Giếng Nước Đầu Làng",
-      "link": "https://www.youtube.com/watch?v=vjxFSdmJVS4",
-      "video_id": "vjxFSdmJVS4",
-      "ngay": "02/12/2026",
-      "gio": "05:18"
-    },
-    {
-      "tieu_de": "Muốn cạnh tranh tốt hơn, hãy bắt đầu từ sở trường của mình",
-      "link": "https://www.youtube.com/watch?v=6dS4Wi7CAnU",
-      "video_id": "6dS4Wi7CAnU",
-      "ngay": "02/12/2026",
-      "gio": "04:40"
-    },
-    {
-      "tieu_de": "Sản phẩm từng bán chạy, tại sao vẫn phải thay đổi?",
-      "link": "https://www.youtube.com/watch?v=mqLR2KWjSr8",
-      "video_id": "mqLR2KWjSr8",
-      "ngay": "01/12/2026",
-      "gio": "18:23"
-    },
-    {
-      "tieu_de": "Nho Chín Chiều Tím | Vườn Nho Bên Sườn Đồi",
-      "link": "https://www.youtube.com/watch?v=dFQVR8kwYnA",
-      "video_id": "dFQVR8kwYnA",
-      "ngay": "01/12/2026",
       "gio": "15:30"
     }
   ]
