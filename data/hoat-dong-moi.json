@@ -1,7 +1,28 @@
 {
-  "cap_nhat_luc": "2026-12-04T02:44:59+07:00",
+  "cap_nhat_luc": "2026-12-04T17:23:09+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Sen Vàng Chiều Nay | Hồ Sen Vàng Lúc Hoàng Hôn",
+      "link": "https://www.youtube.com/watch?v=Z1U6MaIsT2c",
+      "video_id": "Z1U6MaIsT2c",
+      "ngay": "04/12/2026",
+      "gio": "15:30"
+    },
+    {
+      "tieu_de": "Ngày Mới Trong Veo | Vườn Hoa Cúc Họa Mi Bên Bờ Sông",
+      "link": "https://www.youtube.com/watch?v=X1IzqeoJ4Pc",
+      "video_id": "X1IzqeoJ4Pc",
+      "ngay": "04/12/2026",
+      "gio": "06:36"
+    },
+    {
+      "tieu_de": "Thành công không chỉ là nhận được gì, mà còn là đóng góp được gì",
+      "link": "https://www.youtube.com/watch?v=CADvciAeU2M",
+      "video_id": "CADvciAeU2M",
+      "ngay": "04/12/2026",
+      "gio": "05:02"
+    },
     {
       "tieu_de": "Biết nói không với cuộc vui để nói có với mục tiêu",
       "link": "https://www.youtube.com/watch?v=p9IyQDcD_A0",
@@ -22,27 +43,6 @@
       "video_id": "6c4-W8V2pVU",
       "ngay": "03/12/2026",
       "gio": "05:14"
-    },
-    {
-      "tieu_de": "Muốn tiến bộ, đôi khi phải bước ra khỏi sự thoải mái",
-      "link": "https://www.youtube.com/watch?v=JPt-_PBrp0Y",
-      "video_id": "JPt-_PBrp0Y",
-      "ngay": "03/12/2026",
-      "gio": "04:43"
-    },
-    {
-      "tieu_de": "Đòn bẩy tài chính giống như con dao: Hữu ích hay nguy hiểm tùy người sử dụng",
-      "link": "https://www.youtube.com/watch?v=aHvTnwnRSbs",
-      "video_id": "aHvTnwnRSbs",
-      "ngay": "02/12/2026",
-      "gio": "21:03"
-    },
-    {
-      "tieu_de": "Chiều Vui Nhẹ Nhàng | Đồi Hoa Hoạt Hình Với Chú Thỏ Trắng",
-      "link": "https://www.youtube.com/watch?v=BUbbIBpokUA",
-      "video_id": "BUbbIBpokUA",
-      "ngay": "02/12/2026",
-      "gio": "15:30"
     }
   ]
 }
