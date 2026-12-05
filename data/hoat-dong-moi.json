@@ -1,7 +1,21 @@
 {
-  "cap_nhat_luc": "2026-12-04T17:23:09+07:00",
+  "cap_nhat_luc": "2026-12-05T08:56:25+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Bắt Đầu Từ Việc Nhỏ | Vườn Hoa Loa Kèn Trắng Bên Bờ Sông",
+      "link": "https://www.youtube.com/watch?v=EYAemvHliJk",
+      "video_id": "EYAemvHliJk",
+      "ngay": "05/12/2026",
+      "gio": "05:15"
+    },
+    {
+      "tieu_de": "Muốn xây nhà cao, trước hết phải có nền móng vững",
+      "link": "https://www.youtube.com/watch?v=GkTolOT6z6Y",
+      "video_id": "GkTolOT6z6Y",
+      "ngay": "05/12/2026",
+      "gio": "05:08"
+    },
     {
       "tieu_de": "Sen Vàng Chiều Nay | Hồ Sen Vàng Lúc Hoàng Hôn",
       "link": "https://www.youtube.com/watch?v=Z1U6MaIsT2c",
@@ -29,20 +43,6 @@
       "video_id": "p9IyQDcD_A0",
       "ngay": "03/12/2026",
       "gio": "18:26"
-    },
-    {
-      "tieu_de": "Chiều Quê Bình Yên | Đàn Trâu Bên Bờ Sông",
-      "link": "https://www.youtube.com/watch?v=kUlomu8onsI",
-      "video_id": "kUlomu8onsI",
-      "ngay": "03/12/2026",
-      "gio": "15:30"
-    },
-    {
-      "tieu_de": "Ngày Mới Thắm Tươi | Vườn Hoa Thược Dược Bên Bờ Sông",
-      "link": "https://www.youtube.com/watch?v=6c4-W8V2pVU",
-      "video_id": "6c4-W8V2pVU",
-      "ngay": "03/12/2026",
-      "gio": "05:14"
     }
   ]
 }
