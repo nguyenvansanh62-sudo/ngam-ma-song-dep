@@ -1,7 +1,21 @@
 {
-  "cap_nhat_luc": "2026-12-05T08:56:25+07:00",
+  "cap_nhat_luc": "2026-12-05T17:56:50+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Sông Trôi Êm | Sông Xanh Chiều Quê",
+      "link": "https://www.youtube.com/watch?v=DUYErx-Pt-M",
+      "video_id": "DUYErx-Pt-M",
+      "ngay": "05/12/2026",
+      "gio": "16:47"
+    },
+    {
+      "tieu_de": "Đọc sách buồn ngủ — hãy gắn cho nó một lý do",
+      "link": "https://www.youtube.com/watch?v=3GSfFWV50mU",
+      "video_id": "3GSfFWV50mU",
+      "ngay": "05/12/2026",
+      "gio": "14:46"
+    },
     {
       "tieu_de": "Bắt Đầu Từ Việc Nhỏ | Vườn Hoa Loa Kèn Trắng Bên Bờ Sông",
       "link": "https://www.youtube.com/watch?v=EYAemvHliJk",
@@ -29,20 +43,6 @@
       "video_id": "X1IzqeoJ4Pc",
       "ngay": "04/12/2026",
       "gio": "06:36"
-    },
-    {
-      "tieu_de": "Thành công không chỉ là nhận được gì, mà còn là đóng góp được gì",
-      "link": "https://www.youtube.com/watch?v=CADvciAeU2M",
-      "video_id": "CADvciAeU2M",
-      "ngay": "04/12/2026",
-      "gio": "05:02"
-    },
-    {
-      "tieu_de": "Biết nói không với cuộc vui để nói có với mục tiêu",
-      "link": "https://www.youtube.com/watch?v=p9IyQDcD_A0",
-      "video_id": "p9IyQDcD_A0",
-      "ngay": "03/12/2026",
-      "gio": "18:26"
     }
   ]
 }
