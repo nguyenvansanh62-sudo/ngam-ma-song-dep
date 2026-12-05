@@ -1,7 +1,14 @@
 {
-  "cap_nhat_luc": "2026-12-05T17:56:50+07:00",
+  "cap_nhat_luc": "2026-12-06T02:25:12+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Tháp Đôi Petronas | Cả Đoàn Vẫy Tay Dưới Chân Tháp",
+      "link": "https://www.youtube.com/watch?v=SYdZ3zyW8hU",
+      "video_id": "SYdZ3zyW8hU",
+      "ngay": "05/12/2026",
+      "gio": "20:41"
+    },
     {
       "tieu_de": "Sông Trôi Êm | Sông Xanh Chiều Quê",
       "link": "https://www.youtube.com/watch?v=DUYErx-Pt-M",
@@ -36,13 +43,6 @@
       "video_id": "Z1U6MaIsT2c",
       "ngay": "04/12/2026",
       "gio": "15:30"
-    },
-    {
-      "tieu_de": "Ngày Mới Trong Veo | Vườn Hoa Cúc Họa Mi Bên Bờ Sông",
-      "link": "https://www.youtube.com/watch?v=X1IzqeoJ4Pc",
-      "video_id": "X1IzqeoJ4Pc",
-      "ngay": "04/12/2026",
-      "gio": "06:36"
     }
   ]
 }
