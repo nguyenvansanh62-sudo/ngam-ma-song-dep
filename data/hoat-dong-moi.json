@@ -1,7 +1,21 @@
 {
-  "cap_nhat_luc": "2026-12-06T02:25:12+07:00",
+  "cap_nhat_luc": "2026-12-06T08:47:49+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Sắc Màu Ngày Mới | Đồng Hoa Tulip Rực Rỡ",
+      "link": "https://www.youtube.com/watch?v=j7QZ9Yxaiv0",
+      "video_id": "j7QZ9Yxaiv0",
+      "ngay": "06/12/2026",
+      "gio": "06:22"
+    },
+    {
+      "tieu_de": "Nỗi sợ của bạn có bốn mắt xích",
+      "link": "https://www.youtube.com/watch?v=qPLIB-UmDz0",
+      "video_id": "qPLIB-UmDz0",
+      "ngay": "06/12/2026",
+      "gio": "04:43"
+    },
     {
       "tieu_de": "Tháp Đôi Petronas | Cả Đoàn Vẫy Tay Dưới Chân Tháp",
       "link": "https://www.youtube.com/watch?v=SYdZ3zyW8hU",
@@ -29,20 +43,6 @@
       "video_id": "EYAemvHliJk",
       "ngay": "05/12/2026",
       "gio": "05:15"
-    },
-    {
-      "tieu_de": "Muốn xây nhà cao, trước hết phải có nền móng vững",
-      "link": "https://www.youtube.com/watch?v=GkTolOT6z6Y",
-      "video_id": "GkTolOT6z6Y",
-      "ngay": "05/12/2026",
-      "gio": "05:08"
-    },
-    {
-      "tieu_de": "Sen Vàng Chiều Nay | Hồ Sen Vàng Lúc Hoàng Hôn",
-      "link": "https://www.youtube.com/watch?v=Z1U6MaIsT2c",
-      "video_id": "Z1U6MaIsT2c",
-      "ngay": "04/12/2026",
-      "gio": "15:30"
     }
   ]
 }
