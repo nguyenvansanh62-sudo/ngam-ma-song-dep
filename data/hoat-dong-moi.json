@@ -1,7 +1,14 @@
 {
-  "cap_nhat_luc": "2026-12-06T08:47:49+07:00",
+  "cap_nhat_luc": "2026-12-06T17:37:05+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Chiều Thơm Hoa Nhài | Vườn Hoa Nhài Trắng",
+      "link": "https://www.youtube.com/watch?v=o4l2um_T4QA",
+      "video_id": "o4l2um_T4QA",
+      "ngay": "06/12/2026",
+      "gio": "15:30"
+    },
     {
       "tieu_de": "Sắc Màu Ngày Mới | Đồng Hoa Tulip Rực Rỡ",
       "link": "https://www.youtube.com/watch?v=j7QZ9Yxaiv0",
@@ -36,13 +43,6 @@
       "video_id": "3GSfFWV50mU",
       "ngay": "05/12/2026",
       "gio": "14:46"
-    },
-    {
-      "tieu_de": "Bắt Đầu Từ Việc Nhỏ | Vườn Hoa Loa Kèn Trắng Bên Bờ Sông",
-      "link": "https://www.youtube.com/watch?v=EYAemvHliJk",
-      "video_id": "EYAemvHliJk",
-      "ngay": "05/12/2026",
-      "gio": "05:15"
     }
   ]
 }
