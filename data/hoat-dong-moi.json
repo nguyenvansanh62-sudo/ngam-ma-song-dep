@@ -1,7 +1,14 @@
 {
-  "cap_nhat_luc": "2026-12-06T17:37:05+07:00",
+  "cap_nhat_luc": "2026-12-07T02:24:55+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Khởi Hành Đi Malaysia | Cả Đoàn Vẫy Tay Ở Sân Bay Tân Sơn Nhất",
+      "link": "https://www.youtube.com/watch?v=7FTwCATC8Sg",
+      "video_id": "7FTwCATC8Sg",
+      "ngay": "06/12/2026",
+      "gio": "20:32"
+    },
     {
       "tieu_de": "Chiều Thơm Hoa Nhài | Vườn Hoa Nhài Trắng",
       "link": "https://www.youtube.com/watch?v=o4l2um_T4QA",
@@ -36,13 +43,6 @@
       "video_id": "DUYErx-Pt-M",
       "ngay": "05/12/2026",
       "gio": "16:47"
-    },
-    {
-      "tieu_de": "Đọc sách buồn ngủ — hãy gắn cho nó một lý do",
-      "link": "https://www.youtube.com/watch?v=3GSfFWV50mU",
-      "video_id": "3GSfFWV50mU",
-      "ngay": "05/12/2026",
-      "gio": "14:46"
     }
   ]
 }
