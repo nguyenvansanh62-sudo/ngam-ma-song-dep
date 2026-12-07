@@ -1,7 +1,14 @@
 {
-  "cap_nhat_luc": "2026-12-07T02:24:55+07:00",
+  "cap_nhat_luc": "2026-12-07T08:23:54+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Hãy viết nỗi sợ hãi ra",
+      "link": "https://www.youtube.com/watch?v=Cy1L_l74ryQ",
+      "video_id": "Cy1L_l74ryQ",
+      "ngay": "07/12/2026",
+      "gio": "06:31"
+    },
     {
       "tieu_de": "Khởi Hành Đi Malaysia | Cả Đoàn Vẫy Tay Ở Sân Bay Tân Sơn Nhất",
       "link": "https://www.youtube.com/watch?v=7FTwCATC8Sg",
@@ -36,13 +43,6 @@
       "video_id": "SYdZ3zyW8hU",
       "ngay": "05/12/2026",
       "gio": "20:41"
-    },
-    {
-      "tieu_de": "Sông Trôi Êm | Sông Xanh Chiều Quê",
-      "link": "https://www.youtube.com/watch?v=DUYErx-Pt-M",
-      "video_id": "DUYErx-Pt-M",
-      "ngay": "05/12/2026",
-      "gio": "16:47"
     }
   ]
 }
