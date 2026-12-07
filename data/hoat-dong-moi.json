@@ -1,7 +1,28 @@
 {
-  "cap_nhat_luc": "2026-12-07T17:11:57+07:00",
+  "cap_nhat_luc": "2026-12-08T06:53:58+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Bẫy bằng cấp cao",
+      "link": "https://www.youtube.com/watch?v=c5pfEegQvvw",
+      "video_id": "c5pfEegQvvw",
+      "ngay": "08/12/2026",
+      "gio": "05:19"
+    },
+    {
+      "tieu_de": "Tím Ngát Ngày Mới | Đồng Hoa Oải Hương",
+      "link": "https://www.youtube.com/watch?v=gcr1tZXp0O0",
+      "video_id": "gcr1tZXp0O0",
+      "ngay": "08/12/2026",
+      "gio": "05:11"
+    },
+    {
+      "tieu_de": "Thời gian tạo ra tiền, tiền không mua được thời gian",
+      "link": "https://www.youtube.com/watch?v=0KaKJzla0Dc",
+      "video_id": "0KaKJzla0Dc",
+      "ngay": "07/12/2026",
+      "gio": "20:19"
+    },
     {
       "tieu_de": "Chiều Vàng Trên Biển | Sóng Vỗ Đá Hoàng Hôn",
       "link": "https://www.youtube.com/watch?v=No7d1zM8R_Q",
@@ -22,27 +43,6 @@
       "video_id": "Cy1L_l74ryQ",
       "ngay": "07/12/2026",
       "gio": "06:31"
-    },
-    {
-      "tieu_de": "Khởi Hành Đi Malaysia | Cả Đoàn Vẫy Tay Ở Sân Bay Tân Sơn Nhất",
-      "link": "https://www.youtube.com/watch?v=7FTwCATC8Sg",
-      "video_id": "7FTwCATC8Sg",
-      "ngay": "06/12/2026",
-      "gio": "20:32"
-    },
-    {
-      "tieu_de": "Chiều Thơm Hoa Nhài | Vườn Hoa Nhài Trắng",
-      "link": "https://www.youtube.com/watch?v=o4l2um_T4QA",
-      "video_id": "o4l2um_T4QA",
-      "ngay": "06/12/2026",
-      "gio": "15:30"
-    },
-    {
-      "tieu_de": "Sắc Màu Ngày Mới | Đồng Hoa Tulip Rực Rỡ",
-      "link": "https://www.youtube.com/watch?v=j7QZ9Yxaiv0",
-      "video_id": "j7QZ9Yxaiv0",
-      "ngay": "06/12/2026",
-      "gio": "06:22"
     }
   ]
 }
