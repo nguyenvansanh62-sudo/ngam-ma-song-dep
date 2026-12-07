@@ -1,7 +1,21 @@
 {
-  "cap_nhat_luc": "2026-12-07T08:23:54+07:00",
+  "cap_nhat_luc": "2026-12-07T17:11:57+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Chiều Vàng Trên Biển | Sóng Vỗ Đá Hoàng Hôn",
+      "link": "https://www.youtube.com/watch?v=No7d1zM8R_Q",
+      "video_id": "No7d1zM8R_Q",
+      "ngay": "07/12/2026",
+      "gio": "15:30"
+    },
+    {
+      "tieu_de": "Suối Chảy Trong Rừng | Dòng Suối Mát Lành",
+      "link": "https://www.youtube.com/watch?v=zu_SzrehfDc",
+      "video_id": "zu_SzrehfDc",
+      "ngay": "07/12/2026",
+      "gio": "08:24"
+    },
     {
       "tieu_de": "Hãy viết nỗi sợ hãi ra",
       "link": "https://www.youtube.com/watch?v=Cy1L_l74ryQ",
@@ -29,20 +43,6 @@
       "video_id": "j7QZ9Yxaiv0",
       "ngay": "06/12/2026",
       "gio": "06:22"
-    },
-    {
-      "tieu_de": "Nỗi sợ của bạn có bốn mắt xích",
-      "link": "https://www.youtube.com/watch?v=qPLIB-UmDz0",
-      "video_id": "qPLIB-UmDz0",
-      "ngay": "06/12/2026",
-      "gio": "04:43"
-    },
-    {
-      "tieu_de": "Tháp Đôi Petronas | Cả Đoàn Vẫy Tay Dưới Chân Tháp",
-      "link": "https://www.youtube.com/watch?v=SYdZ3zyW8hU",
-      "video_id": "SYdZ3zyW8hU",
-      "ngay": "05/12/2026",
-      "gio": "20:41"
     }
   ]
 }
