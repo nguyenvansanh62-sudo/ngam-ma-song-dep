@@ -1,48 +1,48 @@
 {
-  "cap_nhat_luc": "2026-12-09T05:29:13+07:00",
+  "cap_nhat_luc": "2026-12-10T06:33:08+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Vườn Hoa Rực Rỡ | Hoa Sao Nhái Trong Gió",
+      "link": "https://www.youtube.com/watch?v=yGxTRA4NYQQ",
+      "video_id": "yGxTRA4NYQQ",
+      "ngay": "10/12/2026",
+      "gio": "05:22"
+    },
+    {
+      "tieu_de": "Nơi nào có đam mê thì nơi đó không có nếp nhăn",
+      "link": "https://www.youtube.com/watch?v=hJhPqYcx1uA",
+      "video_id": "hJhPqYcx1uA",
+      "ngay": "10/12/2026",
+      "gio": "04:30"
+    },
+    {
+      "tieu_de": "Ba câu hỏi tự vấn mỗi ngày",
+      "link": "https://www.youtube.com/watch?v=xRNxIz-FWuo",
+      "video_id": "xRNxIz-FWuo",
+      "ngay": "09/12/2026",
+      "gio": "19:31"
+    },
+    {
+      "tieu_de": "Cực Quang Trên Vịnh | Ánh Sáng Đêm Xanh",
+      "link": "https://www.youtube.com/watch?v=lueUWv60GQ4",
+      "video_id": "lueUWv60GQ4",
+      "ngay": "09/12/2026",
+      "gio": "15:30"
+    },
+    {
+      "tieu_de": "Anh Đào Nở Rộ | Sắc Hồng Buổi Sáng",
+      "link": "https://www.youtube.com/watch?v=vCHOyVt6xSU",
+      "video_id": "vCHOyVt6xSU",
+      "ngay": "09/12/2026",
+      "gio": "05:54"
+    },
     {
       "tieu_de": "Chín mươi mấy tuổi vẫn đọc sách hai tiếng mỗi ngày",
       "link": "https://www.youtube.com/watch?v=HvxDLbqDWbg",
       "video_id": "HvxDLbqDWbg",
       "ngay": "09/12/2026",
       "gio": "04:30"
-    },
-    {
-      "tieu_de": "Thác Đổ Giữa Rừng | Nước Chảy Rêu Xanh",
-      "link": "https://www.youtube.com/watch?v=DwcmcZgTNzY",
-      "video_id": "DwcmcZgTNzY",
-      "ngay": "08/12/2026",
-      "gio": "15:30"
-    },
-    {
-      "tieu_de": "Bẫy bằng cấp cao",
-      "link": "https://www.youtube.com/watch?v=c5pfEegQvvw",
-      "video_id": "c5pfEegQvvw",
-      "ngay": "08/12/2026",
-      "gio": "05:19"
-    },
-    {
-      "tieu_de": "Tím Ngát Ngày Mới | Đồng Hoa Oải Hương",
-      "link": "https://www.youtube.com/watch?v=gcr1tZXp0O0",
-      "video_id": "gcr1tZXp0O0",
-      "ngay": "08/12/2026",
-      "gio": "05:11"
-    },
-    {
-      "tieu_de": "Thời gian tạo ra tiền, tiền không mua được thời gian",
-      "link": "https://www.youtube.com/watch?v=0KaKJzla0Dc",
-      "video_id": "0KaKJzla0Dc",
-      "ngay": "07/12/2026",
-      "gio": "20:19"
-    },
-    {
-      "tieu_de": "Chiều Vàng Trên Biển | Sóng Vỗ Đá Hoàng Hôn",
-      "link": "https://www.youtube.com/watch?v=No7d1zM8R_Q",
-      "video_id": "No7d1zM8R_Q",
-      "ngay": "07/12/2026",
-      "gio": "15:30"
     }
   ]
 }
