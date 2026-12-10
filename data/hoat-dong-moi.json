@@ -1,7 +1,28 @@
 {
-  "cap_nhat_luc": "2026-12-10T06:33:08+07:00",
+  "cap_nhat_luc": "2026-12-10T21:38:36+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Chiêu luật sư giả và cái bẫy đóng thêm tiền",
+      "link": "https://www.youtube.com/watch?v=4giY_15sIDE",
+      "video_id": "4giY_15sIDE",
+      "ngay": "10/12/2026",
+      "gio": "19:01"
+    },
+    {
+      "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
+      "link": "https://www.youtube.com/watch?v=-IKXEnzw_G4",
+      "video_id": "-IKXEnzw_G4",
+      "ngay": "10/12/2026",
+      "gio": "15:36"
+    },
+    {
+      "tieu_de": "Mây Trôi Đỉnh Tuyết | Núi Tuyết Dolomites",
+      "link": "https://www.youtube.com/watch?v=wXqv47PIJnc",
+      "video_id": "wXqv47PIJnc",
+      "ngay": "10/12/2026",
+      "gio": "15:30"
+    },
     {
       "tieu_de": "Vườn Hoa Rực Rỡ | Hoa Sao Nhái Trong Gió",
       "link": "https://www.youtube.com/watch?v=yGxTRA4NYQQ",
@@ -22,27 +43,6 @@
       "video_id": "xRNxIz-FWuo",
       "ngay": "09/12/2026",
       "gio": "19:31"
-    },
-    {
-      "tieu_de": "Cực Quang Trên Vịnh | Ánh Sáng Đêm Xanh",
-      "link": "https://www.youtube.com/watch?v=lueUWv60GQ4",
-      "video_id": "lueUWv60GQ4",
-      "ngay": "09/12/2026",
-      "gio": "15:30"
-    },
-    {
-      "tieu_de": "Anh Đào Nở Rộ | Sắc Hồng Buổi Sáng",
-      "link": "https://www.youtube.com/watch?v=vCHOyVt6xSU",
-      "video_id": "vCHOyVt6xSU",
-      "ngay": "09/12/2026",
-      "gio": "05:54"
-    },
-    {
-      "tieu_de": "Chín mươi mấy tuổi vẫn đọc sách hai tiếng mỗi ngày",
-      "link": "https://www.youtube.com/watch?v=HvxDLbqDWbg",
-      "video_id": "HvxDLbqDWbg",
-      "ngay": "09/12/2026",
-      "gio": "04:30"
     }
   ]
 }
