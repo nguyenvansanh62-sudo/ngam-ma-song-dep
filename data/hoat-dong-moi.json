@@ -1,13 +1,41 @@
 {
-  "cap_nhat_luc": "2026-12-13T00:03:26+07:00",
+  "cap_nhat_luc": "2026-12-14T05:57:57+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Ngày Mới Trong Veo | Cá Koi Bơi Trong Ao Trong",
+      "link": "https://www.youtube.com/watch?v=eJLxYw5SanI",
+      "video_id": "eJLxYw5SanI",
+      "ngay": "14/12/2026",
+      "gio": "05:19"
+    },
+    {
+      "tieu_de": "Nắng Chiều Trên Sóng | Sóng Hoàng Hôn",
+      "link": "https://www.youtube.com/watch?v=gRjf-4kKV-s",
+      "video_id": "gRjf-4kKV-s",
+      "ngay": "13/12/2026",
+      "gio": "15:30"
+    },
+    {
+      "tieu_de": "Bận rộn chưa chắc đã tiến bộ — đánh đổi phải có chiến lược",
+      "link": "https://www.youtube.com/watch?v=jCm0qwRVfcU",
+      "video_id": "jCm0qwRVfcU",
+      "ngay": "13/12/2026",
+      "gio": "07:00"
+    },
+    {
+      "tieu_de": "Ngày Mới Rộn Ràng | Bướm Bay Giữa Vườn Hoa",
+      "link": "https://www.youtube.com/watch?v=rjQ9yMF1utU",
+      "video_id": "rjQ9yMF1utU",
+      "ngay": "13/12/2026",
+      "gio": "05:14"
+    },
     {
       "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
       "link": "https://www.youtube.com/watch?v=4tQRakSyY24",
       "video_id": "4tQRakSyY24",
-      "ngay": "12/12/2026",
-      "gio": "15:26"
+      "ngay": "13/12/2026",
+      "gio": "04:23"
     },
     {
       "tieu_de": "Lá Vàng Chiều Thu | Lá Vàng Trôi Trên Suối",
@@ -15,34 +43,6 @@
       "video_id": "FMAkQIeohPo",
       "ngay": "12/12/2026",
       "gio": "15:30"
-    },
-    {
-      "tieu_de": "Bình Minh Trên Mây | Bình Minh Alps",
-      "link": "https://www.youtube.com/watch?v=5qxEZwlhQSU",
-      "video_id": "5qxEZwlhQSU",
-      "ngay": "12/12/2026",
-      "gio": "05:21"
-    },
-    {
-      "tieu_de": "Giữ lời hứa, sống có trách nhiệm",
-      "link": "https://www.youtube.com/watch?v=g9iDpL4ULMo",
-      "video_id": "g9iDpL4ULMo",
-      "ngay": "12/12/2026",
-      "gio": "05:11"
-    },
-    {
-      "tieu_de": "NGUYỄN VĂN SÁNH",
-      "link": "https://www.youtube.com/watch?v=YwsJ_Ku3Ke4",
-      "video_id": "YwsJ_Ku3Ke4",
-      "ngay": "12/12/2026",
-      "gio": "04:21"
-    },
-    {
-      "tieu_de": "Nghỉ học lớp 7, 14 tuổi đi làm thuê",
-      "link": "https://www.youtube.com/watch?v=BYkyOYRgoHA",
-      "video_id": "BYkyOYRgoHA",
-      "ngay": "11/12/2026",
-      "gio": "23:07"
     }
   ]
 }
