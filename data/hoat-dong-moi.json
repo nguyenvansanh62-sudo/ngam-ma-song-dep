@@ -1,7 +1,28 @@
 {
-  "cap_nhat_luc": "2026-12-15T15:47:50+07:00",
+  "cap_nhat_luc": "2026-12-16T09:59:48+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Tại sao không phải là tôi",
+      "link": "https://www.youtube.com/watch?v=hI7U9VEX0rw",
+      "video_id": "hI7U9VEX0rw",
+      "ngay": "16/12/2026",
+      "gio": "07:00"
+    },
+    {
+      "tieu_de": "Thống nhất lời nói và hành động",
+      "link": "https://www.youtube.com/watch?v=xaY9xUszoUI",
+      "video_id": "xaY9xUszoUI",
+      "ngay": "16/12/2026",
+      "gio": "06:15"
+    },
+    {
+      "tieu_de": "Ngày Mới Hiền Hòa | Hươu Nhỏ Đón Nắng Sớm",
+      "link": "https://www.youtube.com/watch?v=7nS2xLlGI1M",
+      "video_id": "7nS2xLlGI1M",
+      "ngay": "16/12/2026",
+      "gio": "06:09"
+    },
     {
       "tieu_de": "Chiều Vui Rừng Thu | Cáo Nhỏ Dạo Rừng Thu",
       "link": "https://www.youtube.com/watch?v=qFDn2mpbUM8",
@@ -22,27 +43,6 @@
       "video_id": "N8hFCelp9y4",
       "ngay": "15/12/2026",
       "gio": "05:19"
-    },
-    {
-      "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
-      "link": "https://www.youtube.com/watch?v=TzSXTXVSFtc",
-      "video_id": "TzSXTXVSFtc",
-      "ngay": "15/12/2026",
-      "gio": "04:29"
-    },
-    {
-      "tieu_de": "Chiều Yên Mặt Hồ | Mặt Hồ Chiều Yên Ả",
-      "link": "https://www.youtube.com/watch?v=hXE05SllXOs",
-      "video_id": "hXE05SllXOs",
-      "ngay": "14/12/2026",
-      "gio": "15:30"
-    },
-    {
-      "tieu_de": "Thống nhất lời nói và hành động",
-      "link": "https://www.youtube.com/watch?v=bMEOyJjjzko",
-      "video_id": "bMEOyJjjzko",
-      "ngay": "14/12/2026",
-      "gio": "07:00"
     }
   ]
 }
