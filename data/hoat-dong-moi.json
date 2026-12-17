@@ -1,7 +1,21 @@
 {
-  "cap_nhat_luc": "2026-12-17T06:08:50+07:00",
+  "cap_nhat_luc": "2026-12-17T09:47:53+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Vô chiêu thắng hữu chiêu",
+      "link": "https://www.youtube.com/watch?v=jHH7Eqfwwww",
+      "video_id": "jHH7Eqfwwww",
+      "ngay": "17/12/2026",
+      "gio": "07:00"
+    },
+    {
+      "tieu_de": "Bay Cao Ngày Mới | Máy Bay Nhỏ Qua Mái Nhà",
+      "link": "https://www.youtube.com/watch?v=QWuxYinX0WQ",
+      "video_id": "QWuxYinX0WQ",
+      "ngay": "17/12/2026",
+      "gio": "06:10"
+    },
     {
       "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
       "link": "https://www.youtube.com/watch?v=RIzvUzSenKQ",
@@ -29,20 +43,6 @@
       "video_id": "hI7U9VEX0rw",
       "ngay": "16/12/2026",
       "gio": "07:00"
-    },
-    {
-      "tieu_de": "Thống nhất lời nói và hành động",
-      "link": "https://www.youtube.com/watch?v=xaY9xUszoUI",
-      "video_id": "xaY9xUszoUI",
-      "ngay": "16/12/2026",
-      "gio": "06:15"
-    },
-    {
-      "tieu_de": "Ngày Mới Hiền Hòa | Hươu Nhỏ Đón Nắng Sớm",
-      "link": "https://www.youtube.com/watch?v=7nS2xLlGI1M",
-      "video_id": "7nS2xLlGI1M",
-      "ngay": "16/12/2026",
-      "gio": "06:09"
     }
   ]
 }
