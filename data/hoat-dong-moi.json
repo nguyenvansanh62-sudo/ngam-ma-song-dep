@@ -1,20 +1,27 @@
 {
-  "cap_nhat_luc": "2026-12-18T04:23:21+07:00",
+  "cap_nhat_luc": "2026-12-18T05:48:11+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Ngày Mới Hiền Lành | Đàn Cừu Đón Nắng Sớm",
+      "link": "https://www.youtube.com/watch?v=EbB7vGkg3Hw",
+      "video_id": "EbB7vGkg3Hw",
+      "ngay": "18/12/2026",
+      "gio": "05:21"
+    },
+    {
+      "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
+      "link": "https://www.youtube.com/watch?v=GxOavZZmIW8",
+      "video_id": "GxOavZZmIW8",
+      "ngay": "18/12/2026",
+      "gio": "04:24"
+    },
     {
       "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
       "link": "https://www.youtube.com/watch?v=g8a8K1vUVqI",
       "video_id": "g8a8K1vUVqI",
       "ngay": "18/12/2026",
       "gio": "03:07"
-    },
-    {
-      "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
-      "link": "https://www.youtube.com/watch?v=GxOavZZmIW8",
-      "video_id": "GxOavZZmIW8",
-      "ngay": "17/12/2026",
-      "gio": "15:35"
     },
     {
       "tieu_de": "Chiều Vàng Đồng Hoa | Ngựa Phi Qua Đồng Hoa Chiều",
@@ -36,13 +43,6 @@
       "video_id": "QWuxYinX0WQ",
       "ngay": "17/12/2026",
       "gio": "06:10"
-    },
-    {
-      "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
-      "link": "https://www.youtube.com/watch?v=RIzvUzSenKQ",
-      "video_id": "RIzvUzSenKQ",
-      "ngay": "17/12/2026",
-      "gio": "05:29"
     }
   ]
 }
