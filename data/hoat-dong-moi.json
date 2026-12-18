@@ -1,7 +1,21 @@
 {
-  "cap_nhat_luc": "2026-12-18T07:52:48+07:00",
+  "cap_nhat_luc": "2026-12-18T17:48:05+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
+      "link": "https://www.youtube.com/watch?v=j2Vm7UrIOm4",
+      "video_id": "j2Vm7UrIOm4",
+      "ngay": "18/12/2026",
+      "gio": "15:29"
+    },
+    {
+      "tieu_de": "Chiều Yên Đàn Chim | Đàn Chim Bay Về Trong Nắng Chiều",
+      "link": "https://www.youtube.com/watch?v=-AKySH5MWtE",
+      "video_id": "-AKySH5MWtE",
+      "ngay": "18/12/2026",
+      "gio": "15:30"
+    },
     {
       "tieu_de": "Đừng cả tin mà vay hộ",
       "link": "https://www.youtube.com/watch?v=iDuYAjbLp_8",
@@ -29,20 +43,6 @@
       "video_id": "g8a8K1vUVqI",
       "ngay": "18/12/2026",
       "gio": "03:07"
-    },
-    {
-      "tieu_de": "Chiều Vàng Đồng Hoa | Ngựa Phi Qua Đồng Hoa Chiều",
-      "link": "https://www.youtube.com/watch?v=S59J2xxSnOk",
-      "video_id": "S59J2xxSnOk",
-      "ngay": "17/12/2026",
-      "gio": "15:30"
-    },
-    {
-      "tieu_de": "Vô chiêu thắng hữu chiêu",
-      "link": "https://www.youtube.com/watch?v=jHH7Eqfwwww",
-      "video_id": "jHH7Eqfwwww",
-      "ngay": "17/12/2026",
-      "gio": "07:00"
     }
   ]
 }
