@@ -1,7 +1,14 @@
 {
-  "cap_nhat_luc": "2026-12-18T05:48:11+07:00",
+  "cap_nhat_luc": "2026-12-18T07:52:48+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Đừng cả tin mà vay hộ",
+      "link": "https://www.youtube.com/watch?v=iDuYAjbLp_8",
+      "video_id": "iDuYAjbLp_8",
+      "ngay": "18/12/2026",
+      "gio": "07:02"
+    },
     {
       "tieu_de": "Ngày Mới Hiền Lành | Đàn Cừu Đón Nắng Sớm",
       "link": "https://www.youtube.com/watch?v=EbB7vGkg3Hw",
@@ -36,13 +43,6 @@
       "video_id": "jHH7Eqfwwww",
       "ngay": "17/12/2026",
       "gio": "07:00"
-    },
-    {
-      "tieu_de": "Bay Cao Ngày Mới | Máy Bay Nhỏ Qua Mái Nhà",
-      "link": "https://www.youtube.com/watch?v=QWuxYinX0WQ",
-      "video_id": "QWuxYinX0WQ",
-      "ngay": "17/12/2026",
-      "gio": "06:10"
     }
   ]
 }
