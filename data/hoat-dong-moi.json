@@ -1,13 +1,27 @@
 {
-  "cap_nhat_luc": "2026-12-18T17:48:05+07:00",
+  "cap_nhat_luc": "2026-12-19T09:22:57+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Người ba 66 tuổi đi một mình sang Trung Quốc",
+      "link": "https://www.youtube.com/watch?v=TjZqsNaJ2js",
+      "video_id": "TjZqsNaJ2js",
+      "ngay": "19/12/2026",
+      "gio": "07:00"
+    },
+    {
+      "tieu_de": "Ngày Mới Vui Nhộn | Thuyền Buồm Lướt Sóng",
+      "link": "https://www.youtube.com/watch?v=uobf9HPSFXY",
+      "video_id": "uobf9HPSFXY",
+      "ngay": "19/12/2026",
+      "gio": "06:19"
+    },
     {
       "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
       "link": "https://www.youtube.com/watch?v=j2Vm7UrIOm4",
       "video_id": "j2Vm7UrIOm4",
-      "ngay": "18/12/2026",
-      "gio": "15:29"
+      "ngay": "19/12/2026",
+      "gio": "04:43"
     },
     {
       "tieu_de": "Chiều Yên Đàn Chim | Đàn Chim Bay Về Trong Nắng Chiều",
@@ -29,20 +43,6 @@
       "video_id": "EbB7vGkg3Hw",
       "ngay": "18/12/2026",
       "gio": "05:21"
-    },
-    {
-      "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
-      "link": "https://www.youtube.com/watch?v=GxOavZZmIW8",
-      "video_id": "GxOavZZmIW8",
-      "ngay": "18/12/2026",
-      "gio": "04:24"
-    },
-    {
-      "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
-      "link": "https://www.youtube.com/watch?v=g8a8K1vUVqI",
-      "video_id": "g8a8K1vUVqI",
-      "ngay": "18/12/2026",
-      "gio": "03:07"
     }
   ]
 }
