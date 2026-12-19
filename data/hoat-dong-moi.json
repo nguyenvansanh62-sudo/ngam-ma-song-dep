@@ -1,7 +1,21 @@
 {
-  "cap_nhat_luc": "2026-12-19T14:12:38+07:00",
+  "cap_nhat_luc": "2026-12-19T17:47:35+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
+      "link": "https://www.youtube.com/watch?v=O8Wngj1T7X0",
+      "video_id": "O8Wngj1T7X0",
+      "ngay": "19/12/2026",
+      "gio": "15:33"
+    },
+    {
+      "tieu_de": "Chiều Trôi Nhẹ Nhàng | Khinh Khí Cầu Hoàng Hôn",
+      "link": "https://www.youtube.com/watch?v=zy_BHp-mciE",
+      "video_id": "zy_BHp-mciE",
+      "ngay": "19/12/2026",
+      "gio": "15:30"
+    },
     {
       "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
       "link": "https://www.youtube.com/watch?v=6_RPU7pT3EQ",
@@ -29,20 +43,6 @@
       "video_id": "j2Vm7UrIOm4",
       "ngay": "19/12/2026",
       "gio": "04:43"
-    },
-    {
-      "tieu_de": "Chiều Yên Đàn Chim | Đàn Chim Bay Về Trong Nắng Chiều",
-      "link": "https://www.youtube.com/watch?v=-AKySH5MWtE",
-      "video_id": "-AKySH5MWtE",
-      "ngay": "18/12/2026",
-      "gio": "15:30"
-    },
-    {
-      "tieu_de": "Đừng cả tin mà vay hộ",
-      "link": "https://www.youtube.com/watch?v=iDuYAjbLp_8",
-      "video_id": "iDuYAjbLp_8",
-      "ngay": "18/12/2026",
-      "gio": "07:02"
     }
   ]
 }
