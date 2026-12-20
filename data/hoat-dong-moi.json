@@ -1,7 +1,14 @@
 {
-  "cap_nhat_luc": "2026-12-20T05:51:24+07:00",
+  "cap_nhat_luc": "2026-12-20T08:16:12+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Từ lương 1,8 triệu đến làm lại",
+      "link": "https://www.youtube.com/watch?v=kC8-ghuT6-Y",
+      "video_id": "kC8-ghuT6-Y",
+      "ngay": "20/12/2026",
+      "gio": "07:00"
+    },
     {
       "tieu_de": "Ngày Mới Tự Do | Hải Âu Trên Biển",
       "link": "https://www.youtube.com/watch?v=Caxd-HIEYzM",
@@ -36,13 +43,6 @@
       "video_id": "TjZqsNaJ2js",
       "ngay": "19/12/2026",
       "gio": "07:00"
-    },
-    {
-      "tieu_de": "Ngày Mới Vui Nhộn | Thuyền Buồm Lướt Sóng",
-      "link": "https://www.youtube.com/watch?v=uobf9HPSFXY",
-      "video_id": "uobf9HPSFXY",
-      "ngay": "19/12/2026",
-      "gio": "06:19"
     }
   ]
 }
