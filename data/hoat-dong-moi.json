@@ -1,7 +1,14 @@
 {
-  "cap_nhat_luc": "2026-12-20T08:16:12+07:00",
+  "cap_nhat_luc": "2026-12-20T15:15:04+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
+      "link": "https://www.youtube.com/watch?v=KBJ9ciZMvJw",
+      "video_id": "KBJ9ciZMvJw",
+      "ngay": "20/12/2026",
+      "gio": "10:01"
+    },
     {
       "tieu_de": "Từ lương 1,8 triệu đến làm lại",
       "link": "https://www.youtube.com/watch?v=kC8-ghuT6-Y",
@@ -36,13 +43,6 @@
       "video_id": "zy_BHp-mciE",
       "ngay": "19/12/2026",
       "gio": "15:30"
-    },
-    {
-      "tieu_de": "Người ba 66 tuổi đi một mình sang Trung Quốc",
-      "link": "https://www.youtube.com/watch?v=TjZqsNaJ2js",
-      "video_id": "TjZqsNaJ2js",
-      "ngay": "19/12/2026",
-      "gio": "07:00"
     }
   ]
 }
