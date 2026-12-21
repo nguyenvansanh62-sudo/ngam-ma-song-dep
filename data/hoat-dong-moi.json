@@ -1,7 +1,21 @@
 {
-  "cap_nhat_luc": "2026-12-21T15:02:23+07:00",
+  "cap_nhat_luc": "2026-12-21T16:21:34+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
+      "link": "https://www.youtube.com/watch?v=pdZNWZ8jZGI",
+      "video_id": "pdZNWZ8jZGI",
+      "ngay": "21/12/2026",
+      "gio": "15:39"
+    },
+    {
+      "tieu_de": "Hoa Vàng Chiều Nay | Đồng Hoa Trong Gió",
+      "link": "https://www.youtube.com/watch?v=YaC-rU2AUvQ",
+      "video_id": "YaC-rU2AUvQ",
+      "ngay": "21/12/2026",
+      "gio": "15:30"
+    },
     {
       "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
       "link": "https://www.youtube.com/watch?v=lEXRm345F-8",
@@ -29,20 +43,6 @@
       "video_id": "qvCd0t4Cnno",
       "ngay": "21/12/2026",
       "gio": "04:00"
-    },
-    {
-      "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
-      "link": "https://www.youtube.com/watch?v=KBJ9ciZMvJw",
-      "video_id": "KBJ9ciZMvJw",
-      "ngay": "21/12/2026",
-      "gio": "01:50"
-    },
-    {
-      "tieu_de": "Chiều Yên Chim Nhỏ | Chim Ruồi Bên Hoa Hồng",
-      "link": "https://www.youtube.com/watch?v=C1xlYcncx3Q",
-      "video_id": "C1xlYcncx3Q",
-      "ngay": "20/12/2026",
-      "gio": "15:30"
     }
   ]
 }
