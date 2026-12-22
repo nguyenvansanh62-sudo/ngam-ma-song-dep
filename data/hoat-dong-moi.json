@@ -1,7 +1,14 @@
 {
-  "cap_nhat_luc": "2026-12-23T05:14:03+07:00",
+  "cap_nhat_luc": "2026-12-23T05:48:14+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Ngày Mới Bình An | Bồ Câu Trắng Bay",
+      "link": "https://www.youtube.com/watch?v=sXPIsIJpRaQ",
+      "video_id": "sXPIsIJpRaQ",
+      "ngay": "23/12/2026",
+      "gio": "05:46"
+    },
     {
       "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
       "link": "https://www.youtube.com/watch?v=u9xeWyhH_TI",
@@ -36,13 +43,6 @@
       "video_id": "UW2lAzoeSaY",
       "ngay": "22/12/2026",
       "gio": "05:39"
-    },
-    {
-      "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
-      "link": "https://www.youtube.com/watch?v=pdZNWZ8jZGI",
-      "video_id": "pdZNWZ8jZGI",
-      "ngay": "22/12/2026",
-      "gio": "04:08"
     }
   ]
 }
