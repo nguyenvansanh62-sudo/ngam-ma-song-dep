@@ -1,20 +1,34 @@
 {
-  "cap_nhat_luc": "2026-12-22T02:16:00+07:00",
+  "cap_nhat_luc": "2026-12-22T08:40:05+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Chừa cho người một đường lui",
+      "link": "https://www.youtube.com/watch?v=mpnr8lYdMng",
+      "video_id": "mpnr8lYdMng",
+      "ngay": "22/12/2026",
+      "gio": "07:00"
+    },
+    {
+      "tieu_de": "Ngày Mới Chăm Chỉ | Sóc Nhỏ Đón Nắng",
+      "link": "https://www.youtube.com/watch?v=UW2lAzoeSaY",
+      "video_id": "UW2lAzoeSaY",
+      "ngay": "22/12/2026",
+      "gio": "05:39"
+    },
+    {
+      "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
+      "link": "https://www.youtube.com/watch?v=pdZNWZ8jZGI",
+      "video_id": "pdZNWZ8jZGI",
+      "ngay": "22/12/2026",
+      "gio": "04:08"
+    },
     {
       "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
       "link": "https://www.youtube.com/watch?v=lEXRm345F-8",
       "video_id": "lEXRm345F-8",
       "ngay": "22/12/2026",
       "gio": "01:14"
-    },
-    {
-      "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
-      "link": "https://www.youtube.com/watch?v=pdZNWZ8jZGI",
-      "video_id": "pdZNWZ8jZGI",
-      "ngay": "21/12/2026",
-      "gio": "15:39"
     },
     {
       "tieu_de": "Hoa Vàng Chiều Nay | Đồng Hoa Trong Gió",
@@ -29,20 +43,6 @@
       "video_id": "J_Kj4wf8XII",
       "ngay": "21/12/2026",
       "gio": "07:01"
-    },
-    {
-      "tieu_de": "Ngày Mới Nhẹ Nhàng | Bướm Trên Vườn Hoa",
-      "link": "https://www.youtube.com/watch?v=b_pw0ckCfaE",
-      "video_id": "b_pw0ckCfaE",
-      "ngay": "21/12/2026",
-      "gio": "05:58"
-    },
-    {
-      "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
-      "link": "https://www.youtube.com/watch?v=qvCd0t4Cnno",
-      "video_id": "qvCd0t4Cnno",
-      "ngay": "21/12/2026",
-      "gio": "04:00"
     }
   ]
 }
