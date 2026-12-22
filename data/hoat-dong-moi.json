@@ -1,7 +1,21 @@
 {
-  "cap_nhat_luc": "2026-12-22T15:01:30+07:00",
+  "cap_nhat_luc": "2026-12-22T16:14:45+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
+      "link": "https://www.youtube.com/watch?v=u9xeWyhH_TI",
+      "video_id": "u9xeWyhH_TI",
+      "ngay": "22/12/2026",
+      "gio": "15:32"
+    },
+    {
+      "tieu_de": "Chiều Xanh Bậc Thang | Ruộng Bậc Thang Nắng Chiều",
+      "link": "https://www.youtube.com/watch?v=msg9c7hDtYk",
+      "video_id": "msg9c7hDtYk",
+      "ngay": "22/12/2026",
+      "gio": "15:30"
+    },
     {
       "tieu_de": "MR NGUYỄN SÁNH",
       "link": "https://www.youtube.com/watch?v=sGhHJrs9VzE",
@@ -29,20 +43,6 @@
       "video_id": "pdZNWZ8jZGI",
       "ngay": "22/12/2026",
       "gio": "04:08"
-    },
-    {
-      "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
-      "link": "https://www.youtube.com/watch?v=lEXRm345F-8",
-      "video_id": "lEXRm345F-8",
-      "ngay": "22/12/2026",
-      "gio": "01:14"
-    },
-    {
-      "tieu_de": "Hoa Vàng Chiều Nay | Đồng Hoa Trong Gió",
-      "link": "https://www.youtube.com/watch?v=YaC-rU2AUvQ",
-      "video_id": "YaC-rU2AUvQ",
-      "ngay": "21/12/2026",
-      "gio": "15:30"
     }
   ]
 }
