@@ -1,7 +1,14 @@
 {
-  "cap_nhat_luc": "2026-12-22T08:40:05+07:00",
+  "cap_nhat_luc": "2026-12-22T15:01:30+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "MR NGUYỄN SÁNH",
+      "link": "https://www.youtube.com/watch?v=sGhHJrs9VzE",
+      "video_id": "sGhHJrs9VzE",
+      "ngay": "22/12/2026",
+      "gio": "10:17"
+    },
     {
       "tieu_de": "Chừa cho người một đường lui",
       "link": "https://www.youtube.com/watch?v=mpnr8lYdMng",
@@ -36,13 +43,6 @@
       "video_id": "YaC-rU2AUvQ",
       "ngay": "21/12/2026",
       "gio": "15:30"
-    },
-    {
-      "tieu_de": "Đừng chỉ thương con khi con ốm",
-      "link": "https://www.youtube.com/watch?v=J_Kj4wf8XII",
-      "video_id": "J_Kj4wf8XII",
-      "ngay": "21/12/2026",
-      "gio": "07:01"
     }
   ]
 }
