@@ -1,13 +1,27 @@
 {
-  "cap_nhat_luc": "2026-12-23T17:31:03+07:00",
+  "cap_nhat_luc": "2026-12-24T05:48:42+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Ngày Mới Ấm Áp | Nai Giữa Rừng Thông",
+      "link": "https://www.youtube.com/watch?v=BoSsz-DP5U8",
+      "video_id": "BoSsz-DP5U8",
+      "ngay": "24/12/2026",
+      "gio": "05:24"
+    },
     {
       "tieu_de": "MR NGUYỄN SÁNH",
       "link": "https://www.youtube.com/watch?v=oFUZkeEEAGU",
       "video_id": "oFUZkeEEAGU",
-      "ngay": "23/12/2026",
-      "gio": "15:48"
+      "ngay": "24/12/2026",
+      "gio": "04:27"
+    },
+    {
+      "tieu_de": "MR NGUYỄN SÁNH",
+      "link": "https://www.youtube.com/watch?v=iZcERvM5nUA",
+      "video_id": "iZcERvM5nUA",
+      "ngay": "24/12/2026",
+      "gio": "02:07"
     },
     {
       "tieu_de": "Hồ Lặng Chiều Nay | Hoàng Hôn Bên Hồ Núi",
@@ -24,25 +38,11 @@
       "gio": "13:25"
     },
     {
-      "tieu_de": "MR NGUYỄN SÁNH",
-      "link": "https://www.youtube.com/watch?v=iZcERvM5nUA",
-      "video_id": "iZcERvM5nUA",
-      "ngay": "23/12/2026",
-      "gio": "10:14"
-    },
-    {
       "tieu_de": "Ngày Mới Bình An | Bồ Câu Trắng Bay",
       "link": "https://www.youtube.com/watch?v=sXPIsIJpRaQ",
       "video_id": "sXPIsIJpRaQ",
       "ngay": "23/12/2026",
       "gio": "05:46"
-    },
-    {
-      "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
-      "link": "https://www.youtube.com/watch?v=u9xeWyhH_TI",
-      "video_id": "u9xeWyhH_TI",
-      "ngay": "23/12/2026",
-      "gio": "04:18"
     }
   ]
 }
