@@ -1,7 +1,21 @@
 {
-  "cap_nhat_luc": "2026-12-23T13:48:20+07:00",
+  "cap_nhat_luc": "2026-12-23T17:31:03+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "MR NGUYỄN SÁNH",
+      "link": "https://www.youtube.com/watch?v=oFUZkeEEAGU",
+      "video_id": "oFUZkeEEAGU",
+      "ngay": "23/12/2026",
+      "gio": "15:48"
+    },
+    {
+      "tieu_de": "Hồ Lặng Chiều Nay | Hoàng Hôn Bên Hồ Núi",
+      "link": "https://www.youtube.com/watch?v=UKYWZKm9Bv0",
+      "video_id": "UKYWZKm9Bv0",
+      "ngay": "23/12/2026",
+      "gio": "15:30"
+    },
     {
       "tieu_de": "Không mở thì chợ vẫn đông",
       "link": "https://www.youtube.com/watch?v=ZgzNrhUfdQ0",
@@ -29,20 +43,6 @@
       "video_id": "u9xeWyhH_TI",
       "ngay": "23/12/2026",
       "gio": "04:18"
-    },
-    {
-      "tieu_de": "MR NGUYỄN SÁNH",
-      "link": "https://www.youtube.com/watch?v=sGhHJrs9VzE",
-      "video_id": "sGhHJrs9VzE",
-      "ngay": "23/12/2026",
-      "gio": "01:26"
-    },
-    {
-      "tieu_de": "Chiều Xanh Bậc Thang | Ruộng Bậc Thang Nắng Chiều",
-      "link": "https://www.youtube.com/watch?v=msg9c7hDtYk",
-      "video_id": "msg9c7hDtYk",
-      "ngay": "22/12/2026",
-      "gio": "15:30"
     }
   ]
 }
