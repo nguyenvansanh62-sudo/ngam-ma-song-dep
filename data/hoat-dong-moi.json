@@ -1,7 +1,21 @@
 {
-  "cap_nhat_luc": "2026-12-23T05:48:14+07:00",
+  "cap_nhat_luc": "2026-12-23T13:48:20+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Không mở thì chợ vẫn đông",
+      "link": "https://www.youtube.com/watch?v=ZgzNrhUfdQ0",
+      "video_id": "ZgzNrhUfdQ0",
+      "ngay": "23/12/2026",
+      "gio": "13:25"
+    },
+    {
+      "tieu_de": "MR NGUYỄN SÁNH",
+      "link": "https://www.youtube.com/watch?v=iZcERvM5nUA",
+      "video_id": "iZcERvM5nUA",
+      "ngay": "23/12/2026",
+      "gio": "10:14"
+    },
     {
       "tieu_de": "Ngày Mới Bình An | Bồ Câu Trắng Bay",
       "link": "https://www.youtube.com/watch?v=sXPIsIJpRaQ",
@@ -29,20 +43,6 @@
       "video_id": "msg9c7hDtYk",
       "ngay": "22/12/2026",
       "gio": "15:30"
-    },
-    {
-      "tieu_de": "Chừa cho người một đường lui",
-      "link": "https://www.youtube.com/watch?v=mpnr8lYdMng",
-      "video_id": "mpnr8lYdMng",
-      "ngay": "22/12/2026",
-      "gio": "07:00"
-    },
-    {
-      "tieu_de": "Ngày Mới Chăm Chỉ | Sóc Nhỏ Đón Nắng",
-      "link": "https://www.youtube.com/watch?v=UW2lAzoeSaY",
-      "video_id": "UW2lAzoeSaY",
-      "ngay": "22/12/2026",
-      "gio": "05:39"
     }
   ]
 }
