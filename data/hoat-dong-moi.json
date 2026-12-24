@@ -1,7 +1,14 @@
 {
-  "cap_nhat_luc": "2026-12-24T09:49:32+07:00",
+  "cap_nhat_luc": "2026-12-24T15:02:03+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Biến tư duy thành công thành phản xạ mỗi ngày | Nguyễn Sánh chia sẻ",
+      "link": "https://www.youtube.com/watch?v=svG5P8OZcOk",
+      "video_id": "svG5P8OZcOk",
+      "ngay": "24/12/2026",
+      "gio": "10:20"
+    },
     {
       "tieu_de": "Khả năng cũng rèn luyện được",
       "link": "https://www.youtube.com/watch?v=g5fyYTaqAow",
@@ -17,14 +24,14 @@
       "gio": "05:24"
     },
     {
-      "tieu_de": "MR NGUYỄN SÁNH",
+      "tieu_de": "Sức mạnh tiềm thức – Chương 17: Vận dụng tiềm thức để tha thứ | Nguyễn Sánh đọc sách",
       "link": "https://www.youtube.com/watch?v=oFUZkeEEAGU",
       "video_id": "oFUZkeEEAGU",
       "ngay": "24/12/2026",
       "gio": "04:27"
     },
     {
-      "tieu_de": "MR NGUYỄN SÁNH",
+      "tieu_de": "Cách giao tiếp với tiềm thức khi đã có mục tiêu | Nguyễn Sánh chia sẻ",
       "link": "https://www.youtube.com/watch?v=iZcERvM5nUA",
       "video_id": "iZcERvM5nUA",
       "ngay": "24/12/2026",
@@ -36,13 +43,6 @@
       "video_id": "UKYWZKm9Bv0",
       "ngay": "23/12/2026",
       "gio": "15:30"
-    },
-    {
-      "tieu_de": "Không mở thì chợ vẫn đông",
-      "link": "https://www.youtube.com/watch?v=ZgzNrhUfdQ0",
-      "video_id": "ZgzNrhUfdQ0",
-      "ngay": "23/12/2026",
-      "gio": "13:25"
     }
   ]
 }
