@@ -1,20 +1,27 @@
 {
-  "cap_nhat_luc": "2026-12-25T01:59:54+07:00",
+  "cap_nhat_luc": "2026-12-25T06:38:09+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Hồng Hạc Ngày Mới | Đàn Hồng Hạc Hồng",
+      "link": "https://www.youtube.com/watch?v=dSbImCevIPs",
+      "video_id": "dSbImCevIPs",
+      "ngay": "25/12/2026",
+      "gio": "05:47"
+    },
+    {
+      "tieu_de": "MR NGUYỄN SÁNH",
+      "link": "https://www.youtube.com/watch?v=8h25o3iZ-qA",
+      "video_id": "8h25o3iZ-qA",
+      "ngay": "25/12/2026",
+      "gio": "04:56"
+    },
     {
       "tieu_de": "Biến tư duy thành công thành phản xạ mỗi ngày | Nguyễn Sánh chia sẻ",
       "link": "https://www.youtube.com/watch?v=svG5P8OZcOk",
       "video_id": "svG5P8OZcOk",
       "ngay": "25/12/2026",
       "gio": "01:25"
-    },
-    {
-      "tieu_de": "MR NGUYỄN SÁNH",
-      "link": "https://www.youtube.com/watch?v=8h25o3iZ-qA",
-      "video_id": "8h25o3iZ-qA",
-      "ngay": "24/12/2026",
-      "gio": "16:20"
     },
     {
       "tieu_de": "Chiều Về Thong Dong | Ngựa Trên Đồng Cỏ",
@@ -36,13 +43,6 @@
       "video_id": "BoSsz-DP5U8",
       "ngay": "24/12/2026",
       "gio": "05:24"
-    },
-    {
-      "tieu_de": "Sức mạnh tiềm thức – Chương 17: Vận dụng tiềm thức để tha thứ | Nguyễn Sánh đọc sách",
-      "link": "https://www.youtube.com/watch?v=oFUZkeEEAGU",
-      "video_id": "oFUZkeEEAGU",
-      "ngay": "24/12/2026",
-      "gio": "04:27"
     }
   ]
 }
