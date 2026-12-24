@@ -1,7 +1,14 @@
 {
-  "cap_nhat_luc": "2026-12-24T05:48:42+07:00",
+  "cap_nhat_luc": "2026-12-24T09:49:32+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Khả năng cũng rèn luyện được",
+      "link": "https://www.youtube.com/watch?v=g5fyYTaqAow",
+      "video_id": "g5fyYTaqAow",
+      "ngay": "24/12/2026",
+      "gio": "07:00"
+    },
     {
       "tieu_de": "Ngày Mới Ấm Áp | Nai Giữa Rừng Thông",
       "link": "https://www.youtube.com/watch?v=BoSsz-DP5U8",
@@ -36,13 +43,6 @@
       "video_id": "ZgzNrhUfdQ0",
       "ngay": "23/12/2026",
       "gio": "13:25"
-    },
-    {
-      "tieu_de": "Ngày Mới Bình An | Bồ Câu Trắng Bay",
-      "link": "https://www.youtube.com/watch?v=sXPIsIJpRaQ",
-      "video_id": "sXPIsIJpRaQ",
-      "ngay": "23/12/2026",
-      "gio": "05:46"
     }
   ]
 }
