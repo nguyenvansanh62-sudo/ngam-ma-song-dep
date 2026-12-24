@@ -1,7 +1,21 @@
 {
-  "cap_nhat_luc": "2026-12-24T15:02:03+07:00",
+  "cap_nhat_luc": "2026-12-24T17:48:23+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "MR NGUYỄN SÁNH",
+      "link": "https://www.youtube.com/watch?v=8h25o3iZ-qA",
+      "video_id": "8h25o3iZ-qA",
+      "ngay": "24/12/2026",
+      "gio": "16:20"
+    },
+    {
+      "tieu_de": "Chiều Về Thong Dong | Ngựa Trên Đồng Cỏ",
+      "link": "https://www.youtube.com/watch?v=QaD2wTmXIZc",
+      "video_id": "QaD2wTmXIZc",
+      "ngay": "24/12/2026",
+      "gio": "15:30"
+    },
     {
       "tieu_de": "Biến tư duy thành công thành phản xạ mỗi ngày | Nguyễn Sánh chia sẻ",
       "link": "https://www.youtube.com/watch?v=svG5P8OZcOk",
@@ -29,20 +43,6 @@
       "video_id": "oFUZkeEEAGU",
       "ngay": "24/12/2026",
       "gio": "04:27"
-    },
-    {
-      "tieu_de": "Cách giao tiếp với tiềm thức khi đã có mục tiêu | Nguyễn Sánh chia sẻ",
-      "link": "https://www.youtube.com/watch?v=iZcERvM5nUA",
-      "video_id": "iZcERvM5nUA",
-      "ngay": "24/12/2026",
-      "gio": "02:07"
-    },
-    {
-      "tieu_de": "Hồ Lặng Chiều Nay | Hoàng Hôn Bên Hồ Núi",
-      "link": "https://www.youtube.com/watch?v=UKYWZKm9Bv0",
-      "video_id": "UKYWZKm9Bv0",
-      "ngay": "23/12/2026",
-      "gio": "15:30"
     }
   ]
 }
