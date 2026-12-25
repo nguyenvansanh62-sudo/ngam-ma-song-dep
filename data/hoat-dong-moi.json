@@ -1,7 +1,14 @@
 {
-  "cap_nhat_luc": "2026-12-25T17:47:34+07:00",
+  "cap_nhat_luc": "2026-12-26T03:42:22+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "MR NGUYỄN SÁNH",
+      "link": "https://www.youtube.com/watch?v=zZDxfTql_S4",
+      "video_id": "zZDxfTql_S4",
+      "ngay": "26/12/2026",
+      "gio": "00:51"
+    },
     {
       "tieu_de": "MR NGUYỄN SÁNH",
       "link": "https://www.youtube.com/watch?v=3S-N7dMvt2k",
@@ -15,13 +22,6 @@
       "video_id": "zDxeo5gfQ78",
       "ngay": "25/12/2026",
       "gio": "15:30"
-    },
-    {
-      "tieu_de": "MR NGUYỄN SÁNH",
-      "link": "https://www.youtube.com/watch?v=zZDxfTql_S4",
-      "video_id": "zZDxfTql_S4",
-      "ngay": "25/12/2026",
-      "gio": "10:16"
     },
     {
       "tieu_de": "Thấu cảm hơn là máy móc",
