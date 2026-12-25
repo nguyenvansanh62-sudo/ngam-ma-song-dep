@@ -1,7 +1,21 @@
 {
-  "cap_nhat_luc": "2026-12-25T15:28:52+07:00",
+  "cap_nhat_luc": "2026-12-25T17:47:34+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "MR NGUYỄN SÁNH",
+      "link": "https://www.youtube.com/watch?v=3S-N7dMvt2k",
+      "video_id": "3S-N7dMvt2k",
+      "ngay": "25/12/2026",
+      "gio": "15:41"
+    },
+    {
+      "tieu_de": "Bước Chậm Chiều Nay | Voi Mẹ Dẫn Con",
+      "link": "https://www.youtube.com/watch?v=zDxeo5gfQ78",
+      "video_id": "zDxeo5gfQ78",
+      "ngay": "25/12/2026",
+      "gio": "15:30"
+    },
     {
       "tieu_de": "MR NGUYỄN SÁNH",
       "link": "https://www.youtube.com/watch?v=zZDxfTql_S4",
@@ -29,20 +43,6 @@
       "video_id": "8h25o3iZ-qA",
       "ngay": "25/12/2026",
       "gio": "04:56"
-    },
-    {
-      "tieu_de": "Biến tư duy thành công thành phản xạ mỗi ngày | Nguyễn Sánh chia sẻ",
-      "link": "https://www.youtube.com/watch?v=svG5P8OZcOk",
-      "video_id": "svG5P8OZcOk",
-      "ngay": "25/12/2026",
-      "gio": "01:25"
-    },
-    {
-      "tieu_de": "Chiều Về Thong Dong | Ngựa Trên Đồng Cỏ",
-      "link": "https://www.youtube.com/watch?v=QaD2wTmXIZc",
-      "video_id": "QaD2wTmXIZc",
-      "ngay": "24/12/2026",
-      "gio": "15:30"
     }
   ]
 }
