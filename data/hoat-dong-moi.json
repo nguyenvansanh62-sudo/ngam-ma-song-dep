@@ -1,7 +1,21 @@
 {
-  "cap_nhat_luc": "2026-12-25T06:38:09+07:00",
+  "cap_nhat_luc": "2026-12-25T15:28:52+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "MR NGUYỄN SÁNH",
+      "link": "https://www.youtube.com/watch?v=zZDxfTql_S4",
+      "video_id": "zZDxfTql_S4",
+      "ngay": "25/12/2026",
+      "gio": "10:16"
+    },
+    {
+      "tieu_de": "Thấu cảm hơn là máy móc",
+      "link": "https://www.youtube.com/watch?v=BnUXNjNcHhE",
+      "video_id": "BnUXNjNcHhE",
+      "ngay": "25/12/2026",
+      "gio": "07:00"
+    },
     {
       "tieu_de": "Hồng Hạc Ngày Mới | Đàn Hồng Hạc Hồng",
       "link": "https://www.youtube.com/watch?v=dSbImCevIPs",
@@ -29,20 +43,6 @@
       "video_id": "QaD2wTmXIZc",
       "ngay": "24/12/2026",
       "gio": "15:30"
-    },
-    {
-      "tieu_de": "Khả năng cũng rèn luyện được",
-      "link": "https://www.youtube.com/watch?v=g5fyYTaqAow",
-      "video_id": "g5fyYTaqAow",
-      "ngay": "24/12/2026",
-      "gio": "07:00"
-    },
-    {
-      "tieu_de": "Ngày Mới Ấm Áp | Nai Giữa Rừng Thông",
-      "link": "https://www.youtube.com/watch?v=BoSsz-DP5U8",
-      "video_id": "BoSsz-DP5U8",
-      "ngay": "24/12/2026",
-      "gio": "05:24"
     }
   ]
 }
