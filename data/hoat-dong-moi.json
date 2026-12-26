@@ -1,7 +1,14 @@
 {
-  "cap_nhat_luc": "2026-12-26T08:25:00+07:00",
+  "cap_nhat_luc": "2026-12-26T17:48:32+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Chiều Xanh Rực Rỡ | Chim Công Xòe Đuôi",
+      "link": "https://www.youtube.com/watch?v=MTGPfAtLl54",
+      "video_id": "MTGPfAtLl54",
+      "ngay": "26/12/2026",
+      "gio": "15:30"
+    },
     {
       "tieu_de": "Cú chạm quý nhất là chạm đến lòng người",
       "link": "https://www.youtube.com/watch?v=KHt7lvZ_Vl0",
@@ -17,14 +24,14 @@
       "gio": "07:14"
     },
     {
-      "tieu_de": "MR NGUYỄN SÁNH",
+      "tieu_de": "Sức mạnh tiềm thức – Chương 19: Vận dụng tiềm thức để xua tan nỗi sợ hãi | Nguyễn Sánh",
       "link": "https://www.youtube.com/watch?v=3S-N7dMvt2k",
       "video_id": "3S-N7dMvt2k",
       "ngay": "26/12/2026",
       "gio": "04:13"
     },
     {
-      "tieu_de": "MR NGUYỄN SÁNH",
+      "tieu_de": "Muốn đạt mục tiêu phải hành động: Tuyên bố với tiềm thức, giữ mình khi nóng giận | Nguyễn Sánh",
       "link": "https://www.youtube.com/watch?v=zZDxfTql_S4",
       "video_id": "zZDxfTql_S4",
       "ngay": "26/12/2026",
@@ -36,13 +43,6 @@
       "video_id": "zDxeo5gfQ78",
       "ngay": "25/12/2026",
       "gio": "15:30"
-    },
-    {
-      "tieu_de": "Thấu cảm hơn là máy móc",
-      "link": "https://www.youtube.com/watch?v=BnUXNjNcHhE",
-      "video_id": "BnUXNjNcHhE",
-      "ngay": "25/12/2026",
-      "gio": "07:00"
     }
   ]
 }
