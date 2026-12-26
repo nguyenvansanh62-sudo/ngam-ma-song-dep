@@ -1,20 +1,34 @@
 {
-  "cap_nhat_luc": "2026-12-26T03:42:22+07:00",
+  "cap_nhat_luc": "2026-12-26T08:25:00+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Cú chạm quý nhất là chạm đến lòng người",
+      "link": "https://www.youtube.com/watch?v=KHt7lvZ_Vl0",
+      "video_id": "KHt7lvZ_Vl0",
+      "ngay": "26/12/2026",
+      "gio": "07:17"
+    },
+    {
+      "tieu_de": "Vui Bước Ngày Mới | Dê Con Giữa Vườn Hoa",
+      "link": "https://www.youtube.com/watch?v=xIfbKxUygrY",
+      "video_id": "xIfbKxUygrY",
+      "ngay": "26/12/2026",
+      "gio": "07:14"
+    },
+    {
+      "tieu_de": "MR NGUYỄN SÁNH",
+      "link": "https://www.youtube.com/watch?v=3S-N7dMvt2k",
+      "video_id": "3S-N7dMvt2k",
+      "ngay": "26/12/2026",
+      "gio": "04:13"
+    },
     {
       "tieu_de": "MR NGUYỄN SÁNH",
       "link": "https://www.youtube.com/watch?v=zZDxfTql_S4",
       "video_id": "zZDxfTql_S4",
       "ngay": "26/12/2026",
       "gio": "00:51"
-    },
-    {
-      "tieu_de": "MR NGUYỄN SÁNH",
-      "link": "https://www.youtube.com/watch?v=3S-N7dMvt2k",
-      "video_id": "3S-N7dMvt2k",
-      "ngay": "25/12/2026",
-      "gio": "15:41"
     },
     {
       "tieu_de": "Bước Chậm Chiều Nay | Voi Mẹ Dẫn Con",
@@ -29,20 +43,6 @@
       "video_id": "BnUXNjNcHhE",
       "ngay": "25/12/2026",
       "gio": "07:00"
-    },
-    {
-      "tieu_de": "Hồng Hạc Ngày Mới | Đàn Hồng Hạc Hồng",
-      "link": "https://www.youtube.com/watch?v=dSbImCevIPs",
-      "video_id": "dSbImCevIPs",
-      "ngay": "25/12/2026",
-      "gio": "05:47"
-    },
-    {
-      "tieu_de": "MR NGUYỄN SÁNH",
-      "link": "https://www.youtube.com/watch?v=8h25o3iZ-qA",
-      "video_id": "8h25o3iZ-qA",
-      "ngay": "25/12/2026",
-      "gio": "04:56"
     }
   ]
 }
