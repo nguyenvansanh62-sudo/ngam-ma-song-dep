@@ -1,7 +1,14 @@
 {
-  "cap_nhat_luc": "2026-12-27T06:49:32+07:00",
+  "cap_nhat_luc": "2026-12-27T09:51:45+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Một năm đáng nhớ đo bằng người mình đã giúp",
+      "link": "https://www.youtube.com/watch?v=UTI1CGXEQa8",
+      "video_id": "UTI1CGXEQa8",
+      "ngay": "27/12/2026",
+      "gio": "07:01"
+    },
     {
       "tieu_de": "Xanh Tươi Ngày Mới | Vẹt Xanh Trên Cành",
       "link": "https://www.youtube.com/watch?v=a_pHGd-81iw",
@@ -36,13 +43,6 @@
       "video_id": "3S-N7dMvt2k",
       "ngay": "26/12/2026",
       "gio": "04:13"
-    },
-    {
-      "tieu_de": "Muốn đạt mục tiêu phải hành động: Tuyên bố với tiềm thức, giữ mình khi nóng giận | Nguyễn Sánh",
-      "link": "https://www.youtube.com/watch?v=zZDxfTql_S4",
-      "video_id": "zZDxfTql_S4",
-      "ngay": "26/12/2026",
-      "gio": "00:51"
     }
   ]
 }
