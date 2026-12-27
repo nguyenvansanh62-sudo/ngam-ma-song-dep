@@ -1,7 +1,28 @@
 {
-  "cap_nhat_luc": "2026-12-27T09:51:45+07:00",
+  "cap_nhat_luc": "2026-12-27T17:49:31+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Chiều Yên Thỏ Nhỏ | Thỏ Nhỏ Trên Cỏ Xanh",
+      "link": "https://www.youtube.com/watch?v=xBxqHZF2qHs",
+      "video_id": "xBxqHZF2qHs",
+      "ngay": "27/12/2026",
+      "gio": "15:30"
+    },
+    {
+      "tieu_de": "Sự kiện trực tiếp của Ngẫm mà sống đẹp",
+      "link": "https://www.youtube.com/watch?v=9Rjs7aFjuTs",
+      "video_id": "9Rjs7aFjuTs",
+      "ngay": "27/12/2026",
+      "gio": "10:38"
+    },
+    {
+      "tieu_de": "Chia sẻ Bảng Tầm Nhìn — điều tôi học được và muốn gửi tới bạn",
+      "link": "https://www.youtube.com/watch?v=dCQxBPyxlq8",
+      "video_id": "dCQxBPyxlq8",
+      "ngay": "27/12/2026",
+      "gio": "10:38"
+    },
     {
       "tieu_de": "Một năm đáng nhớ đo bằng người mình đã giúp",
       "link": "https://www.youtube.com/watch?v=UTI1CGXEQa8",
@@ -22,27 +43,6 @@
       "video_id": "MTGPfAtLl54",
       "ngay": "26/12/2026",
       "gio": "15:30"
-    },
-    {
-      "tieu_de": "Cú chạm quý nhất là chạm đến lòng người",
-      "link": "https://www.youtube.com/watch?v=KHt7lvZ_Vl0",
-      "video_id": "KHt7lvZ_Vl0",
-      "ngay": "26/12/2026",
-      "gio": "07:17"
-    },
-    {
-      "tieu_de": "Vui Bước Ngày Mới | Dê Con Giữa Vườn Hoa",
-      "link": "https://www.youtube.com/watch?v=xIfbKxUygrY",
-      "video_id": "xIfbKxUygrY",
-      "ngay": "26/12/2026",
-      "gio": "07:14"
-    },
-    {
-      "tieu_de": "Sức mạnh tiềm thức – Chương 19: Vận dụng tiềm thức để xua tan nỗi sợ hãi | Nguyễn Sánh",
-      "link": "https://www.youtube.com/watch?v=3S-N7dMvt2k",
-      "video_id": "3S-N7dMvt2k",
-      "ngay": "26/12/2026",
-      "gio": "04:13"
     }
   ]
 }
