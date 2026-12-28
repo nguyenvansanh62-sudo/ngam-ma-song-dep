@@ -1,7 +1,28 @@
 {
-  "cap_nhat_luc": "2026-12-28T15:15:41+07:00",
+  "cap_nhat_luc": "2026-12-28T17:48:28+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "MR NGUYỄN SÁNH",
+      "link": "https://www.youtube.com/watch?v=ERUyx7xcGcE",
+      "video_id": "ERUyx7xcGcE",
+      "ngay": "28/12/2026",
+      "gio": "15:53"
+    },
+    {
+      "tieu_de": "MR NGUYỄN SÁNH",
+      "link": "https://www.youtube.com/watch?v=VUr1UlYbKu8",
+      "video_id": "VUr1UlYbKu8",
+      "ngay": "28/12/2026",
+      "gio": "15:17"
+    },
+    {
+      "tieu_de": "Chậm Mà Yên | Rùa Trên Cỏ Xanh",
+      "link": "https://www.youtube.com/watch?v=yQi7BDsUZHQ",
+      "video_id": "yQi7BDsUZHQ",
+      "ngay": "28/12/2026",
+      "gio": "15:30"
+    },
     {
       "tieu_de": "MR NGUYỄN SÁNH",
       "link": "https://www.youtube.com/watch?v=AbSZSUdb2mo",
@@ -22,27 +43,6 @@
       "video_id": "TWMM7N9WD-c",
       "ngay": "28/12/2026",
       "gio": "07:00"
-    },
-    {
-      "tieu_de": "Vui Tươi Ngày Mới | Gà Con Trên Cỏ Xanh",
-      "link": "https://www.youtube.com/watch?v=Na9gnt7xj4E",
-      "video_id": "Na9gnt7xj4E",
-      "ngay": "28/12/2026",
-      "gio": "06:30"
-    },
-    {
-      "tieu_de": "Chiều Yên Thỏ Nhỏ | Thỏ Nhỏ Trên Cỏ Xanh",
-      "link": "https://www.youtube.com/watch?v=xBxqHZF2qHs",
-      "video_id": "xBxqHZF2qHs",
-      "ngay": "27/12/2026",
-      "gio": "15:30"
-    },
-    {
-      "tieu_de": "Sự kiện trực tiếp của Ngẫm mà sống đẹp",
-      "link": "https://www.youtube.com/watch?v=9Rjs7aFjuTs",
-      "video_id": "9Rjs7aFjuTs",
-      "ngay": "27/12/2026",
-      "gio": "10:38"
     }
   ]
 }
