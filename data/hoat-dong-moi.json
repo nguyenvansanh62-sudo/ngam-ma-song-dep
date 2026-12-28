@@ -1,7 +1,21 @@
 {
-  "cap_nhat_luc": "2026-12-28T09:47:46+07:00",
+  "cap_nhat_luc": "2026-12-28T15:15:41+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "MR NGUYỄN SÁNH",
+      "link": "https://www.youtube.com/watch?v=AbSZSUdb2mo",
+      "video_id": "AbSZSUdb2mo",
+      "ngay": "28/12/2026",
+      "gio": "10:30"
+    },
+    {
+      "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
+      "link": "https://www.youtube.com/watch?v=gQ7RgmfS2gM",
+      "video_id": "gQ7RgmfS2gM",
+      "ngay": "28/12/2026",
+      "gio": "10:33"
+    },
     {
       "tieu_de": "Để lại cho con khả năng tự đứng",
       "link": "https://www.youtube.com/watch?v=TWMM7N9WD-c",
@@ -29,20 +43,6 @@
       "video_id": "9Rjs7aFjuTs",
       "ngay": "27/12/2026",
       "gio": "10:38"
-    },
-    {
-      "tieu_de": "Chia sẻ Bảng Tầm Nhìn — điều tôi học được và muốn gửi tới bạn",
-      "link": "https://www.youtube.com/watch?v=dCQxBPyxlq8",
-      "video_id": "dCQxBPyxlq8",
-      "ngay": "27/12/2026",
-      "gio": "10:38"
-    },
-    {
-      "tieu_de": "Một năm đáng nhớ đo bằng người mình đã giúp",
-      "link": "https://www.youtube.com/watch?v=UTI1CGXEQa8",
-      "video_id": "UTI1CGXEQa8",
-      "ngay": "27/12/2026",
-      "gio": "07:01"
     }
   ]
 }
