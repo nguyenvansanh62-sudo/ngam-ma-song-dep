@@ -1,20 +1,34 @@
 {
-  "cap_nhat_luc": "2026-12-28T17:48:28+07:00",
+  "cap_nhat_luc": "2026-12-29T05:46:51+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Ngày Mới Trong Lành | Thác Nước Giữa Rừng Xanh",
+      "link": "https://www.youtube.com/watch?v=dS5O8XdKvI0",
+      "video_id": "dS5O8XdKvI0",
+      "ngay": "29/12/2026",
+      "gio": "05:11"
+    },
     {
       "tieu_de": "MR NGUYỄN SÁNH",
       "link": "https://www.youtube.com/watch?v=ERUyx7xcGcE",
       "video_id": "ERUyx7xcGcE",
-      "ngay": "28/12/2026",
-      "gio": "15:53"
+      "ngay": "29/12/2026",
+      "gio": "05:03"
     },
     {
       "tieu_de": "MR NGUYỄN SÁNH",
       "link": "https://www.youtube.com/watch?v=VUr1UlYbKu8",
       "video_id": "VUr1UlYbKu8",
-      "ngay": "28/12/2026",
-      "gio": "15:17"
+      "ngay": "29/12/2026",
+      "gio": "03:50"
+    },
+    {
+      "tieu_de": "MR NGUYỄN SÁNH",
+      "link": "https://www.youtube.com/watch?v=AbSZSUdb2mo",
+      "video_id": "AbSZSUdb2mo",
+      "ngay": "29/12/2026",
+      "gio": "01:17"
     },
     {
       "tieu_de": "Chậm Mà Yên | Rùa Trên Cỏ Xanh",
@@ -24,25 +38,11 @@
       "gio": "15:30"
     },
     {
-      "tieu_de": "MR NGUYỄN SÁNH",
-      "link": "https://www.youtube.com/watch?v=AbSZSUdb2mo",
-      "video_id": "AbSZSUdb2mo",
-      "ngay": "28/12/2026",
-      "gio": "10:30"
-    },
-    {
       "tieu_de": "Cuộc họp Zoom của 66.N5.DN132 MR NGUYỄN SÁNH (MR PHAN VI)",
       "link": "https://www.youtube.com/watch?v=gQ7RgmfS2gM",
       "video_id": "gQ7RgmfS2gM",
       "ngay": "28/12/2026",
       "gio": "10:33"
-    },
-    {
-      "tieu_de": "Để lại cho con khả năng tự đứng",
-      "link": "https://www.youtube.com/watch?v=TWMM7N9WD-c",
-      "video_id": "TWMM7N9WD-c",
-      "ngay": "28/12/2026",
-      "gio": "07:00"
     }
   ]
 }
