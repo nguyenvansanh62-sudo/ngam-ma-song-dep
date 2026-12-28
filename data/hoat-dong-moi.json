@@ -1,7 +1,21 @@
 {
-  "cap_nhat_luc": "2026-12-27T17:49:31+07:00",
+  "cap_nhat_luc": "2026-12-28T09:47:46+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Để lại cho con khả năng tự đứng",
+      "link": "https://www.youtube.com/watch?v=TWMM7N9WD-c",
+      "video_id": "TWMM7N9WD-c",
+      "ngay": "28/12/2026",
+      "gio": "07:00"
+    },
+    {
+      "tieu_de": "Vui Tươi Ngày Mới | Gà Con Trên Cỏ Xanh",
+      "link": "https://www.youtube.com/watch?v=Na9gnt7xj4E",
+      "video_id": "Na9gnt7xj4E",
+      "ngay": "28/12/2026",
+      "gio": "06:30"
+    },
     {
       "tieu_de": "Chiều Yên Thỏ Nhỏ | Thỏ Nhỏ Trên Cỏ Xanh",
       "link": "https://www.youtube.com/watch?v=xBxqHZF2qHs",
@@ -29,20 +43,6 @@
       "video_id": "UTI1CGXEQa8",
       "ngay": "27/12/2026",
       "gio": "07:01"
-    },
-    {
-      "tieu_de": "Xanh Tươi Ngày Mới | Vẹt Xanh Trên Cành",
-      "link": "https://www.youtube.com/watch?v=a_pHGd-81iw",
-      "video_id": "a_pHGd-81iw",
-      "ngay": "27/12/2026",
-      "gio": "06:22"
-    },
-    {
-      "tieu_de": "Chiều Xanh Rực Rỡ | Chim Công Xòe Đuôi",
-      "link": "https://www.youtube.com/watch?v=MTGPfAtLl54",
-      "video_id": "MTGPfAtLl54",
-      "ngay": "26/12/2026",
-      "gio": "15:30"
     }
   ]
 }
