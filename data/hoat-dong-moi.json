@@ -1,20 +1,27 @@
 {
-  "cap_nhat_luc": "2026-12-30T16:37:16+07:00",
+  "cap_nhat_luc": "2026-12-31T05:48:16+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Chào Ngày Cuối Năm | Ngỗng Con Bên Mẹ",
+      "link": "https://www.youtube.com/watch?v=sj63xs3VGUg",
+      "video_id": "sj63xs3VGUg",
+      "ngay": "31/12/2026",
+      "gio": "05:10"
+    },
     {
       "tieu_de": "MR NGUYỄN SÁNH",
       "link": "https://www.youtube.com/watch?v=Sjykrjiy4NY",
       "video_id": "Sjykrjiy4NY",
-      "ngay": "30/12/2026",
-      "gio": "16:22"
+      "ngay": "31/12/2026",
+      "gio": "04:54"
     },
     {
       "tieu_de": "MR NGUYỄN SÁNH",
       "link": "https://www.youtube.com/watch?v=OU3crfaTcRQ",
       "video_id": "OU3crfaTcRQ",
-      "ngay": "30/12/2026",
-      "gio": "15:13"
+      "ngay": "31/12/2026",
+      "gio": "04:15"
     },
     {
       "tieu_de": "Chiều Yên Dòng Sông | Thiên Nga Trên Dòng Sông",
@@ -36,13 +43,6 @@
       "video_id": "2qvaScRcAWc",
       "ngay": "30/12/2026",
       "gio": "05:11"
-    },
-    {
-      "tieu_de": "Ngày Mới Rộn Ràng | Chú Chó Nhỏ Trên Cỏ Xanh",
-      "link": "https://www.youtube.com/watch?v=jdF9vbMMuWw",
-      "video_id": "jdF9vbMMuWw",
-      "ngay": "30/12/2026",
-      "gio": "05:09"
     }
   ]
 }
