@@ -1,20 +1,27 @@
 {
-  "cap_nhat_luc": "2027-01-01T04:59:11+07:00",
+  "cap_nhat_luc": "2027-01-01T05:47:30+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Chào Năm Mới | Chim Nhỏ Trên Cành Xanh",
+      "link": "https://www.youtube.com/watch?v=nqrs8vVrh28",
+      "video_id": "nqrs8vVrh28",
+      "ngay": "01/01/2027",
+      "gio": "05:14"
+    },
+    {
+      "tieu_de": "MR NGUYỄN SÁNH",
+      "link": "https://www.youtube.com/watch?v=wP_JbD62Rf0",
+      "video_id": "wP_JbD62Rf0",
+      "ngay": "01/01/2027",
+      "gio": "05:11"
+    },
     {
       "tieu_de": "MR NGUYỄN SÁNH",
       "link": "https://www.youtube.com/watch?v=Uf8cl9YKCvo",
       "video_id": "Uf8cl9YKCvo",
       "ngay": "01/01/2027",
       "gio": "04:35"
-    },
-    {
-      "tieu_de": "MR NGUYỄN SÁNH",
-      "link": "https://www.youtube.com/watch?v=wP_JbD62Rf0",
-      "video_id": "wP_JbD62Rf0",
-      "ngay": "31/12/2026",
-      "gio": "16:44"
     },
     {
       "tieu_de": "Chiều Yên Đồng Cỏ | Đàn Cừu Trên Đồng Cỏ",
@@ -36,13 +43,6 @@
       "video_id": "Sjykrjiy4NY",
       "ngay": "31/12/2026",
       "gio": "04:54"
-    },
-    {
-      "tieu_de": "MR NGUYỄN SÁNH",
-      "link": "https://www.youtube.com/watch?v=OU3crfaTcRQ",
-      "video_id": "OU3crfaTcRQ",
-      "ngay": "31/12/2026",
-      "gio": "04:15"
     }
   ]
 }
