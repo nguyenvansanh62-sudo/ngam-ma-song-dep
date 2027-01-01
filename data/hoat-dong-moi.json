@@ -1,7 +1,21 @@
 {
-  "cap_nhat_luc": "2027-01-01T05:47:30+07:00",
+  "cap_nhat_luc": "2027-01-01T17:47:20+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "MR NGUYỄN SÁNH",
+      "link": "https://www.youtube.com/watch?v=nxipFzRRSFQ",
+      "video_id": "nxipFzRRSFQ",
+      "ngay": "01/01/2027",
+      "gio": "15:16"
+    },
+    {
+      "tieu_de": "Chiều Vàng Cam Chín | Cam Chín Vàng Trong Nắng",
+      "link": "https://www.youtube.com/watch?v=8juN00OSvpI",
+      "video_id": "8juN00OSvpI",
+      "ngay": "01/01/2027",
+      "gio": "15:30"
+    },
     {
       "tieu_de": "Chào Năm Mới | Chim Nhỏ Trên Cành Xanh",
       "link": "https://www.youtube.com/watch?v=nqrs8vVrh28",
@@ -29,20 +43,6 @@
       "video_id": "yfFfl7AUh3A",
       "ngay": "31/12/2026",
       "gio": "15:30"
-    },
-    {
-      "tieu_de": "Chào Ngày Cuối Năm | Ngỗng Con Bên Mẹ",
-      "link": "https://www.youtube.com/watch?v=sj63xs3VGUg",
-      "video_id": "sj63xs3VGUg",
-      "ngay": "31/12/2026",
-      "gio": "05:10"
-    },
-    {
-      "tieu_de": "MR NGUYỄN SÁNH",
-      "link": "https://www.youtube.com/watch?v=Sjykrjiy4NY",
-      "video_id": "Sjykrjiy4NY",
-      "ngay": "31/12/2026",
-      "gio": "04:54"
     }
   ]
 }
