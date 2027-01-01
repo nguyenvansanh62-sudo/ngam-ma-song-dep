@@ -1,7 +1,14 @@
 {
-  "cap_nhat_luc": "2027-01-01T17:47:20+07:00",
+  "cap_nhat_luc": "2027-01-01T21:48:17+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
+    {
+      "tieu_de": "Giữ sức khỏe người thân từ đôi tay sạch",
+      "link": "https://www.youtube.com/watch?v=tvKMgMd8Afg",
+      "video_id": "tvKMgMd8Afg",
+      "ngay": "01/01/2027",
+      "gio": "20:04"
+    },
     {
       "tieu_de": "MR NGUYỄN SÁNH",
       "link": "https://www.youtube.com/watch?v=nxipFzRRSFQ",
@@ -36,13 +43,6 @@
       "video_id": "Uf8cl9YKCvo",
       "ngay": "01/01/2027",
       "gio": "04:35"
-    },
-    {
-      "tieu_de": "Chiều Yên Đồng Cỏ | Đàn Cừu Trên Đồng Cỏ",
-      "link": "https://www.youtube.com/watch?v=yfFfl7AUh3A",
-      "video_id": "yfFfl7AUh3A",
-      "ngay": "31/12/2026",
-      "gio": "15:30"
     }
   ]
 }
