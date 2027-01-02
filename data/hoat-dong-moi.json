@@ -1,9 +1,37 @@
 {
-  "cap_nhat_luc": "2027-01-02T08:21:37+07:00",
+  "cap_nhat_luc": "2027-01-02T17:47:05+07:00",
   "kenh": "Ngẫm mà sống đẹp",
   "hoat_dong": [
     {
-      "tieu_de": "MR NGUYỄN SÁNH",
+      "tieu_de": "Cách nghĩ về tiền mình học từ cha mẹ | Đọc sách Bí mật tư duy triệu phú – Nguyễn Sánh",
+      "link": "https://www.youtube.com/watch?v=1rWRg0Zq9uY",
+      "video_id": "1rWRg0Zq9uY",
+      "ngay": "02/01/2027",
+      "gio": "16:27"
+    },
+    {
+      "tieu_de": "Luật hấp dẫn và hai thời điểm vàng giao tiếp với tiềm thức | Nguyễn Sánh chia sẻ",
+      "link": "https://www.youtube.com/watch?v=kONJHZjMNcE",
+      "video_id": "kONJHZjMNcE",
+      "ngay": "02/01/2027",
+      "gio": "15:32"
+    },
+    {
+      "tieu_de": "Chiều Ngọt Hương Hoa | Ong Nhỏ Hút Mật Trên Hoa",
+      "link": "https://www.youtube.com/watch?v=BW51W69yW84",
+      "video_id": "BW51W69yW84",
+      "ngay": "02/01/2027",
+      "gio": "15:54"
+    },
+    {
+      "tieu_de": "Ngày Mới Nhí Nhảnh | Cún Con Trên Cỏ Xanh",
+      "link": "https://www.youtube.com/watch?v=3mhF9Pdfcok",
+      "video_id": "3mhF9Pdfcok",
+      "ngay": "02/01/2027",
+      "gio": "12:03"
+    },
+    {
+      "tieu_de": "Không ai thành công một mình: giúp người khác cùng đi lên | Nguyễn Sánh chia sẻ",
       "link": "https://www.youtube.com/watch?v=nxipFzRRSFQ",
       "video_id": "nxipFzRRSFQ",
       "ngay": "02/01/2027",
@@ -15,34 +43,6 @@
       "video_id": "tvKMgMd8Afg",
       "ngay": "01/01/2027",
       "gio": "20:04"
-    },
-    {
-      "tieu_de": "Chiều Vàng Cam Chín | Cam Chín Vàng Trong Nắng",
-      "link": "https://www.youtube.com/watch?v=8juN00OSvpI",
-      "video_id": "8juN00OSvpI",
-      "ngay": "01/01/2027",
-      "gio": "15:30"
-    },
-    {
-      "tieu_de": "Chào Năm Mới | Chim Nhỏ Trên Cành Xanh",
-      "link": "https://www.youtube.com/watch?v=nqrs8vVrh28",
-      "video_id": "nqrs8vVrh28",
-      "ngay": "01/01/2027",
-      "gio": "05:14"
-    },
-    {
-      "tieu_de": "MR NGUYỄN SÁNH",
-      "link": "https://www.youtube.com/watch?v=wP_JbD62Rf0",
-      "video_id": "wP_JbD62Rf0",
-      "ngay": "01/01/2027",
-      "gio": "05:11"
-    },
-    {
-      "tieu_de": "MR NGUYỄN SÁNH",
-      "link": "https://www.youtube.com/watch?v=Uf8cl9YKCvo",
-      "video_id": "Uf8cl9YKCvo",
-      "ngay": "01/01/2027",
-      "gio": "04:35"
     }
   ]
 }
